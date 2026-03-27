@@ -1,0 +1,1315 @@
+[
+    {
+        "ScenarioID": "FC1",
+        "facts": [
+            "Vanessa advertised a limited edition vinyl for $500 on a social media platform.",
+            "Niko called Vanessa to reserve the vinyl but stated he could not make payment at the moment.",
+            "Niko requested Vanessa to hold the vinyl for him for a few more days.",
+            "Vanessa agreed to reserve the vinyl until Wednesday at 8pm.",
+            "Vanessa stated she would sell the vinyl to someone else if she did not hear from Niko by the deadline.",
+            "On Tuesday, Ken called and offered $700 to purchase the vinyl.",
+            "Vanessa accepted Ken's offer and sold the vinyl to him.",
+            "Vanessa attempted to inform Niko that the vinyl was sold, but his phone was unreachable.",
+            "Vanessa sent Niko a text message stating she sold the vinyl to someone else.",
+            "Niko returned on Wednesday at 4pm to collect the vinyl and found it was sold."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Reservation of goods",
+            "Breach of contract",
+            "Unilateral contract"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC10",
+        "facts": [
+            "Kim hired a part-time maid named Fatihah.",
+            "Fatihah was under a Maid Agency called MA company.",
+            "Fatihah came to Kim\u2019s house every Wednesday for 3 hours.",
+            "Kim paid Fatihah $80 once she completed her work.",
+            "Kim's job scope for Fatihah included cleaning 4 bedrooms, trimming grass in the backyard, and cleaning the kitchen.",
+            "On the last Wednesday, Fatihah washed Kim's car and made her lunch after completing her prescribed job.",
+            "Fatihah sought an additional $20 for the extra work she performed.",
+            "Kim refused to pay the additional $20.",
+            "The Maid Agency, MA, is seeking to sue Kim for not paying Fatihah's extra work."
+        ],
+        "legal_concepts": [
+            "Employment Contract",
+            "Scope of Work",
+            "Implied Contract for Additional Work",
+            "Unjust Enrichment",
+            "Agency Principles"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC11",
+        "facts": [
+            "Henry and Willow are married.",
+            "Henry promised to pay Willow $20 per week as a weekly allowance.",
+            "Henry promised to take good care of their child while he was away for work.",
+            "The agreement between Henry and Willow was made briefly through text message.",
+            "Henry and Willow were living together despite being in a bad state.",
+            "They have a daughter to take care of.",
+            "Henry stopped transferring the money after paying for the first few weeks.",
+            "Willow sought to claim her weekly allowance.",
+            "Willow sued Henry for breach of contract."
+        ],
+        "legal_concepts": [
+            "Breach of contract",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Intent to create legal relations"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC12",
+        "facts": [
+            "Penny and Tina had brunch together on Saturday.",
+            "Penny made an agreement with Tina regarding her property.",
+            "Penny agreed to transfer her current property to Tina once she found a new place to move in.",
+            "Tina requested Penny to write down the agreement on a piece of paper.",
+            "Penny wrote a note stating her intention to transfer the house to Tina.",
+            "Penny found an ideal studio apartment that met her needs after months of searching.",
+            "Penny informed Tina about her intention to transfer her old house to her.",
+            "Tina packed her belongings and prepared to move into Penny's old house.",
+            "Penny changed her mind and decided not to transfer the property to Tina."
+        ],
+        "legal_concepts": [
+            "Contract Formation",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Specific Performance",
+            "Intention to Create Legal Relations"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC13",
+        "facts": [
+            "Company X offers to pay an ex gratia payment of $600 to employers who worked overtime, including Lucy and Dominic.",
+            "The offer is conditioned on achieving a targeted number of clients in July.",
+            "The offer states: 'This ex-gratia payment is only valid if we are able to achieve 200 clients in July'.",
+            "The offer made to Lucy does not include the condition about achieving 200 clients.",
+            "Both Dominic and Lucy accepted the offer by sending a letter of acceptance to Company X.",
+            "In July, Company X successfully achieved a targeted number of 200 clients.",
+            "Company X decided to revoke the offer by sending a letter of revocation to every employee who worked overtime."
+        ],
+        "legal_concepts": [
+            "Ex gratia payment",
+            "Condition precedent",
+            "Offer",
+            "Acceptance",
+            "Revocation of offer",
+            "Mutual assent"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC14",
+        "facts": [
+            "James and Clarence are both seventeen years old.",
+            "James and Clarence want to open a cafe together in the future.",
+            "James and Clarence attended a coffee workshop.",
+            "The workshop organizer offered payment of $500 through installments over 4 months.",
+            "James and Clarence only paid \u2153 of the workshop fees during the 4-month period.",
+            "The organizer is threatening to take legal action against James and Clarence."
+        ],
+        "legal_concepts": [
+            "Capacity to contract",
+            "Contractual obligation",
+            "Breach of contract",
+            "Minor's contractual rights",
+            "Promise and consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC15",
+        "facts": [
+            "Amy is 21 years old.",
+            "Amy is a property agent.",
+            "Amy went out for drinks with her high school friends on a Friday night.",
+            "Debbie called Amy the following day to thank her for agreeing to sell a property for an exceptionally low price.",
+            "Amy does not remember making any agreement regarding the sale of the property.",
+            "Debbie claims Amy offered her 10 dollars for the property and wrote it down on a piece of paper.",
+            "Amy asserts that she was not serious about the agreement because she was drunk at the time."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Intent to create legal relations",
+            "Capacity to contract",
+            "Incapacity due to intoxication",
+            "Breach of contract"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC16",
+        "facts": [
+            "Jude was a famous dancer since she was 15 years old.",
+            "Jude had made appearances on various reality shows.",
+            "At 17 years old, Jude entered into a contract with Candy, her dance instructor.",
+            "The contract with Candy was valid until June 2023.",
+            "The agreement stipulated that Candy would organize and schedule Jude's training, performances, and dance competitions.",
+            "Jude agreed to follow Candy's instructions and pay her \u2153 of her winnings from competitions along with performance fees.",
+            "In December 2022, Jude refused to follow Candy's instruction to participate in an International dance recital with a performance fee of $300.",
+            "Jude disobeyed Candy's instruction to participate in the Step Up! dance competition with a grand prize of $500,000.",
+            "Candy alleged that Jude is legally bound to obey her instructions."
+        ],
+        "legal_concepts": [
+            "Breach of contract",
+            "Contractual obligations",
+            "Mutual agreement",
+            "Consideration",
+            "Performance fee"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC17",
+        "facts": [
+            "Abby and Tiana are sisters.",
+            "Abby owns a bakery.",
+            "Tiana owns a cafe that specializes in selling coffee.",
+            "Tiana proposed that Abby supply pastries and cakes for half the usual price.",
+            "Abby jokingly responded with 'yes' to Tiana's proposal.",
+            "Abby and Tiana never discussed the proposal again after that day.",
+            "Tiana shows up at Abby's office with a document demanding Abby sign it.",
+            "Tiana threatened to sue Abby for breach of contract if she does not sign.",
+            "Abby's bakery has not been doing well.",
+            "Abby advertised a job to hire someone for a rebrand of her bakery.",
+            "Elena applied for the job advertised by Abby.",
+            "Elena did not receive any reply from Abby after weeks.",
+            "Elena accepted another job during Abby's delay in responding.",
+            "Elena sent an email to Abby during business hours that she no longer wanted the job.",
+            "Abby did not check her email and replied, stating Elena had been accepted for the job.",
+            "Elena did not turn up on Monday for work.",
+            "Abby called Elena to complain about her not showing up for work."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Breach of contract",
+            "Invitation to treat",
+            "Counter-offer",
+            "Consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC18",
+        "facts": [
+            "Lowel wants to sell her limited edition book for RM 1000.",
+            "Lowel placed an advertisement for the book.",
+            "Nina, who is 15 years old, expressed interest in the book.",
+            "Nina offered to buy the book at RM 500.",
+            "Lowel countered that the lowest price is RM 700.",
+            "Nina accepted the counteroffer of RM 700.",
+            "Lowel asked Nina about her age before concluding the negotiation.",
+            "Nina falsely claimed to be 20 years old.",
+            "Nina later confessed she does not have money to pay for the book because she is 15 years old."
+        ],
+        "legal_concepts": [
+            "Contract Formation",
+            "Minor's Capacity to Contract",
+            "Misrepresentation",
+            "Offer and Acceptance",
+            "Counteroffer"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC19",
+        "facts": [
+            "Ken is a charitable rich man who owns a profitable business.",
+            "Ken started a project to provide full scholarships for students unable to afford college tuition fees.",
+            "Ken offered John, an intern at his company, an increase of RM500 in return for managing the scholarship fund.",
+            "John accepted Ken's offer to manage the scholarship fund.",
+            "John realized that the market price for a scholarship fund manager is much higher than RM500.",
+            "John claimed there is insufficient consideration and suggested he should not be bound by the contract.",
+            "Lila, who is 17 years old, applied for a scholarship under Ken's programme.",
+            "Lila was accepted for the scholarship and received funds for her first semester's tuition fees.",
+            "Ken's business experienced financial difficulties and he wanted to allocate the scholarship funds to save his business.",
+            "Lila has not received the funds for her second semester.",
+            "Lila emailed Ken regarding the second semester funds.",
+            "Ken responded that he is no longer paying for Lila's college tuition fees due to lack of consideration and Lila's lack of capacity."
+        ],
+        "legal_concepts": [
+            "Contract",
+            "Consideration",
+            "Capacity to contract",
+            "Offer",
+            "Acceptance"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC2",
+        "facts": [
+            "Dean proposed to sell his skateboard for $400 during a phone call with James.",
+            "James replied, saying to give him time to consider it and indicated silence by 5pm would mean acceptance.",
+            "Dean called another friend, Matty, at 7pm to see if he was interested in buying the skateboard.",
+            "Matty, a professional skater, expressed interest in buying the skateboard.",
+            "Dean informed Matty that he had contacted James earlier and that James was also interested in purchasing the skateboard.",
+            "Dean told Matty he must pay a higher price than the original price of $400 to purchase the skateboard.",
+            "Matty agreed to purchase the skateboard for $600.",
+            "The skateboard was sold to Matty.",
+            "At 7pm, Matty informed James that he bought the skateboard from Dean.",
+            "Dean did not hear from James by the specified time."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Counter-offer",
+            "Acceptance",
+            "Revocation of offer",
+            "Consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC20",
+        "facts": [
+            "Barbara is a successful businesswoman.",
+            "Barbara has two daughters.",
+            "Millicent is Barbara's eldest daughter and a business graduate.",
+            "Millicent is struggling to find a job.",
+            "Barbara offered to employ Millicent with an allowance of RM500.",
+            "Millicent lives at home and does not pay her own bills.",
+            "Barbara did not make Millicent sign an employment contract.",
+            "Barbara and Millicent did not write down their agreement.",
+            "Barbara decided to fire Millicent after a few weeks.",
+            "Millicent argued that firing her would be in breach of their contract.",
+            "Robert is Barbara's second daughter and is still in high school.",
+            "Robert is good at every subject except Math.",
+            "Barbara promised to pay Robert RM1000 if she scores an A in Math.",
+            "Robert scored an A in Math after studying harder.",
+            "Barbara forgot about her promise to Robert regarding the award.",
+            "Robert went online to buy a designer item on a buy now pay later basis.",
+            "Robert could not afford to pay later for the designer item.",
+            "The designer company threatened legal action against Robert."
+        ],
+        "legal_concepts": [
+            "Employment Contract",
+            "Breach of Contract",
+            "Promise",
+            "Consideration",
+            "Contractual Capacity",
+            "Offer",
+            "Acceptance",
+            "Legal Liability"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC21",
+        "facts": [
+            "Raquel owns an antique piece of furniture.",
+            "Raquel advertised the furniture on her Facebook page.",
+            "Chelsea, who is 15 years old, expressed interest in buying the furniture for RM1000.",
+            "Raquel responded that RM1000 is too cheap and stated her lowest price is RM7000.",
+            "Chelsea has a monthly allowance of RM2000 and said she would think about it.",
+            "Raquel agreed to put the furniture on hold for Chelsea for 7 days.",
+            "Raquel's best friend Portia messaged her offering RM7000 for the furniture.",
+            "Raquel decided to sell the furniture to Portia for a special discounted price of RM4000.",
+            "After agreeing to sell to Portia, Raquel learned someone offered RM20,000 for the furniture.",
+            "Raquel sent a message to Chelsea stating she would no longer sell the furniture for RM7000."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Minor's capacity to contract",
+            "Breach of contract",
+            "Promissory estoppel"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC22",
+        "facts": [
+            "Delancy's parents bought two adjoining houses for her as a 21st birthday present.",
+            "Delancy moved into one of the houses because it is nearer to her workplace.",
+            "Delancy offered to rent the second house to Debbie at a reduced rate during her college years.",
+            "Debbie decided to rent the house in reliance on Delancy's promise.",
+            "Three years later, Debbie graduated college.",
+            "Delancy demanded payment of rent at the normal rate and full rent for Debbie's college years.",
+            "Delancy offered her childhood best friend, Blair, to move into her place rent free.",
+            "Blair could not afford to pay rent for Delancy's house.",
+            "Blair agreed to move in rent free.",
+            "On the day of moving in, Delancy presented Blair with a tenancy agreement demanding rent of RM1200 per month.",
+            "Delancy told her younger sister, Emily, that she would pay RM50 for each time she helps with the dishes.",
+            "Emily helped with the dishes every time she came over but has yet to receive any payment from Delancy."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Promise",
+            "Tenancy Agreement",
+            "Reliance"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC23",
+        "facts": [
+            "Ron wanted to sell his house.",
+            "Reagan expressed interest in buying the house.",
+            "Ron offered to sell the house at RM800,000.",
+            "Reagan countered the offer by stating the house is not worth that much and offered RM500,000 instead.",
+            "Ron did not respond to Reagan's counteroffer.",
+            "Reagan stated that if Ron did not respond within 2 days, she would consider the offer accepted.",
+            "Ron stopped responding to Reagan and began negotiating with Brad.",
+            "Ron offered to sell the house at RM800,000 to Brad, who accepted the offer.",
+            "Ron and Brad signed a contract for the sale of the house.",
+            "Brad started a plan to renovate the house and entered into a contract with Appleton Contractor Ltd.",
+            "A delay in the completion of renovation was evident due to worker shortages.",
+            "Brad offered to pay additional money to Appleton Contractor Ltd to complete the renovation on time.",
+            "The renovation was completed on time, but Brad refused to pay the additional money, claiming no consideration was provided.",
+            "After selling the house to Brad, Ron went out for a drink with his brother Mic.",
+            "Mic expressed interest in Ron's collection of signed CD albums and requested them for free.",
+            "Ron got drunk and nodded in agreement to Mic's request.",
+            "Mic took the collection with him after sending Ron home.",
+            "Ron woke up the next day to find his collection missing.",
+            "Reagan called Ron, claiming he breached their contract by selling the house to Brad."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Counteroffer",
+            "Acceptance",
+            "Breach of contract",
+            "Consideration",
+            "Capacity to contract",
+            "Intoxication"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC24",
+        "facts": [
+            "Klaus owns a bakery famous for fancy cakes.",
+            "The bakery's Christmas special is an exceptional bestseller during December.",
+            "Allison, Klaus' daughter, made a social media post that attracted many new customers.",
+            "Diego, a worker, complained about the heavy workload due to high demand for the Christmas special.",
+            "Klaus promised to pay Diego extra to stop his complaints.",
+            "Klaus promised to give Allison extra allowance for her social media post.",
+            "Klaus decided to hire more workers to keep up with high demand.",
+            "Ben, a 14-year-old boy, applied for a job at Klaus' bakery.",
+            "Klaus is hesitant about hiring Ben because he is young but ultimately decides to hire him.",
+            "Ben decided to quit after his first day of working.",
+            "Klaus decided to buy bigger machinery to speed up production.",
+            "Klaus emailed Vikmachine Sdn Bhd to inquire about the price of a machine.",
+            "Vikmachine Sdn Bhd responded that the machine is priced at RM4000.",
+            "Klaus asked if the purchase price includes repair fees for a faulty machine within a year.",
+            "Klaus emailed Vikmachine Sdn Bhd accepting to buy the machine at RM4000 without waiting for a response.",
+            "Vikmachine Sdn Bhd received Klaus' acceptance email but forgot to read it."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Promise",
+            "Consideration",
+            "Employment law (minors)",
+            "Offer",
+            "Acceptance",
+            "Invitation to treat",
+            "Mistake in communication"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC25",
+        "facts": [
+            "Robin owns a lot of property and wishes to sell some of it to start a business.",
+            "Robin wants to sell a land in Klang and a house in Rawang.",
+            "Robin entered into negotiation with Nancy to sell the land in Klang.",
+            "On 1st of May, Robin wrote a letter to Nancy stating her willingness to sell the land for 1.5 million, subject to contract.",
+            "Robin and Nancy further negotiated on the price.",
+            "On 23rd of May, Robin wrote to confirm the sale with Nancy and all essential terms of the contract were included in the letter.",
+            "The letter from Robin to Nancy does not mention 'subject to contract'.",
+            "Robin received a call from her uncle who is suffering from a delusion episode.",
+            "Robin's uncle claims he is rich due to gold falling from the sky and suggests selling the land to him instead of Nancy.",
+            "Robin said yes to her uncle's offer just to go along with his delusion.",
+            "Knowing Steve has always liked her house in Rawang, on 4th of June, Robin wrote a letter to Steve offering to sell the house at half the market price.",
+            "Steve received Robin's letter on 7th of June and sent his acceptance letter on the same day.",
+            "On 8th of June, Rebecca sent a message to Robin expressing her interest to buy the house at a higher price than the market price.",
+            "Robin's sister helped accept Rebecca's offer without knowing Robin had already decided to sell the house to Steve."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Subject to contract",
+            "Capacity to contract",
+            "Mental incapacity",
+            "Agency"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC26",
+        "facts": [
+            "Alex is a software developer working on a revolutionary app.",
+            "Alex believes his app's features could benefit users by providing real-time budget tracking and personalized financial advice.",
+            "Alex meets Emma at a coffee shop and tells her about his app idea.",
+            "Emma agrees to invest $10,000 in Alex's app development.",
+            "Alex drafts an email outlining their agreement.",
+            "The email states that Emma will invest $10,000 and receive 20% of the app's net profits for the first three years after its launch.",
+            "Emma receives the email but does not respond immediately.",
+            "A week goes by without any communication from Emma.",
+            "Alex starts exploring other potential investors.",
+            "Emma replies to the email stating she is still interested but has concerns about the financial projections and the profit share.",
+            "Emma proposes to invest $10,000 if her profit share is lowered to 15% for the first two years and if a more detailed financial forecast is provided."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Offer",
+            "Counteroffer",
+            "Acceptance",
+            "Consideration",
+            "Mutual assent"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC27",
+        "facts": [
+            "Sophie is a talented artist preparing a series of paintings for an art gallery.",
+            "Sophie meets Max, a wealthy art collector, at a gallery opening.",
+            "Max expresses interest in purchasing Sophie's entire art collection once completed.",
+            "Max offers to pay a hefty amount for Sophie's art once it is complete.",
+            "Sophie enthusiastically accepts Max's offer to purchase her artwork.",
+            "Sophie puts all her effort into preparing her art series.",
+            "When Sophie presents the finished art to Max, he states that he has changed his mind and will not purchase the artwork."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Breach of Contract",
+            "Consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC28",
+        "facts": [
+            "Ethan is an avid art collector searching for a specific rare painting.",
+            "Ethan learns about an upcoming art auction organized by a renowned auction house.",
+            "The auction catalog mentions a painting that matches Ethan's desired artwork.",
+            "Ethan decides he's willing to pay up to $50,000 for the painting.",
+            "Ethan raises his paddle when the painting is presented at the auction.",
+            "Bidding escalates quickly, and Ethan bids until the price reaches $45,000.",
+            "Ethan hesitates to continue bidding at $45,000 due to budget constraints.",
+            "The auctioneer asks Ethan if he is in or out at $45,000, and Ethan nods and says, 'I'm in.'",
+            "The auctioneer acknowledges Ethan's response and continues the bidding.",
+            "The final price of the painting rises to $55,000, and another bidder wins it.",
+            "Ethan encounters his friend Olivia, who offers to sell him the painting for $50,000.",
+            "Ethan agrees to buy the painting from Olivia and discusses payment and logistics.",
+            "Olivia provides her bank account details for the transfer.",
+            "Ethan decides to back out of the deal a few days later, having found another painting he prefers.",
+            "Olivia insists that they had a binding contract at the auction for the painting at $50,000."
+        ],
+        "legal_concepts": [
+            "Auction law",
+            "Offer",
+            "Acceptance",
+            "Breach of contract",
+            "Consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC29",
+        "facts": [
+            "GreenCity Municipality is seeking to renovate and modernize a historic city park.",
+            "GreenCity Municipality put out a tender for the renovation project.",
+            "The tender document states that all submitted bids will be considered offers and not invitations to treat.",
+            "Several construction companies express interest in the project.",
+            "ModernBuild Constructions prepares and submits a comprehensive bid to GreenCity Municipality.",
+            "ModernBuild's bid includes detailed plans, cost breakdowns, and a proposed timeline for the renovation project.",
+            "ModernBuild's bid includes a provision to contribute 5% of the project cost to a local environmental charity upon completion.",
+            "GreenCity Municipality acknowledges the receipt of the bid from ModernBuild.",
+            "GreenCity Municipality accepts the bid from ModernBuild Constructions.",
+            "ModernBuild Constructions begins work on the renovation project.",
+            "GreenCity Municipality offers to pay ModernBuild an extra RM100,000 to finish construction three months earlier than agreed.",
+            "ModernBuild accepts the offer to finish three months earlier.",
+            "ModernBuild completes the project three months earlier than the original deadline.",
+            "GreenCity Municipality refuses to pay the extra RM100,000 promised to ModernBuild."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Contract formation",
+            "Consideration",
+            "Modification of contract"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC3",
+        "facts": [
+            "Emma advertised a reward of $100 for finding her lost cat.",
+            "Danny found the cat but had no prior knowledge of Emma's advertisement.",
+            "Danny only learned about the reward after returning the cat to Emma.",
+            "Gillian informed Danny about Emma's advertisement after he returned the cat.",
+            "Emma refused to pay Danny the $100 reward."
+        ],
+        "legal_concepts": [
+            "Unilateral contract",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Knowledge of the reward"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC30",
+        "facts": [
+            "Annie is 16 years old.",
+            "Annie lied about her age to sign a contract.",
+            "Annie signed a contract to follow a dance project with ST Entertainment.",
+            "ST Entertainment is owned by Darren, who is 25 years old.",
+            "The dance project is designed for young adults who are above 21 years old.",
+            "All trainees at ST Entertainment must undergo training for a year.",
+            "Successful trainees receive a certificate of completion and an opportunity to debut in Korea.",
+            "Annie and Darren became good friends during training.",
+            "Annie needed a dress for a performance and approached Darren.",
+            "Darren has another company that sells tailored dresses.",
+            "Darren declared the special price for the dress was RM100,000.",
+            "Annie paid a deposit of RM5,000 for the dress.",
+            "Annie was to pay the remainder after delivery of the dress.",
+            "Annie refused to make the subsequent payment after the dress was delivered.",
+            "ST Entertainment withdrew Annie's certificate of completion.",
+            "ST Entertainment canceled Annie's opportunity to debut in Korea, stating she was not of legal age and there was no contract."
+        ],
+        "legal_concepts": [
+            "Minors and capacity to contract",
+            "Misrepresentation of age",
+            "Duties under a contract",
+            "Unenforceable contracts",
+            "Consideration",
+            "Deposit in sales contracts"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC31",
+        "facts": [
+            "Max is a talented musician known for his unique compositions and exceptional guitar skills.",
+            "Max decides to sell a vintage guitar with sentimental value for RM3000.",
+            "Lena expresses interest in purchasing the guitar after seeing the advertisement.",
+            "Lena inquires about negotiating the price of the guitar.",
+            "Max agrees to negotiate and states his lowest price is RM2500.",
+            "Lena wants to inspect the guitar in person before deciding to purchase it.",
+            "Max agrees to meet Lena the following weekend to inspect the guitar.",
+            "Max's family informs Lena that Max has unexpectedly passed away due to an accident.",
+            "Lena is shocked and saddened by the news of Max's death.",
+            "Lena is unsure about the legal implications regarding the sale of the guitar after Max's death."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Counteroffer",
+            "Invitation to treat",
+            "Agency",
+            "Contractual capacity",
+            "Termination of offer"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC32",
+        "facts": [
+            "Jennie needed a lift to the airport for an early morning flight from Korea to Japan.",
+            "All local taxis were fully booked.",
+            "Jennie asked her friend, Diana, for a lift to the airport.",
+            "Diana agreed to give Jennie a lift to the airport.",
+            "After the trip, Jennie promised to pay Diana for her petrol expenses.",
+            "Jennie also promised to buy Diana a gift for her favour."
+        ],
+        "legal_concepts": [
+            "Promise",
+            "Breach of contract",
+            "Consideration",
+            "Quasi-contract",
+            "Moral obligation"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC33",
+        "facts": [
+            "Emma is a graphic designer running her own freelance design business.",
+            "Emma receives an email from a potential client, Alex, asking for a logo design.",
+            "Alex outlines the project requirements including style, color scheme, and concept for the logo.",
+            "Alex requests a quote for Emma's services in the email.",
+            "Emma reviews the project details and responds, expressing her interest and providing a quote.",
+            "Alex is pleased with Emma's proposal and decides to discuss it with his business partners.",
+            "There is a week of no communication between Alex and Emma.",
+            "Emma receives other project requests and begins working on those assignments.",
+            "Two weeks later, Alex contacts Emma again to inform her the project has been approved by his partners.",
+            "Emma has taken on new projects and informs Alex she cannot take on his project.",
+            "Emma suggests possible collaboration on future projects instead.",
+            "Alex argues that they had a verbal agreement when Emma expressed her interest."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Verbal agreement",
+            "Change in circumstances",
+            "Contractual commitment"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC34",
+        "facts": [
+            "Sarah receives an email from a supplier named Mark with a list of clothing items and their prices.",
+            "Mark offers to provide the items to Sarah's boutique at a wholesale price.",
+            "Mark requests Sarah to respond with her acceptance by the end of the week.",
+            "Sarah reviews the clothing items and expresses interest in purchasing some, but not all, at the wholesale price offered by Mark.",
+            "Before receiving Sarah's email, Mark receives an inquiry from another boutique owner, Lisa.",
+            "Mark provides Lisa with a revised list of clothing items and prices based on her preferences.",
+            "After sending the revised list to Lisa, Mark receives Sarah's email and discovers that some requested items are no longer available.",
+            "Mark contacts Sarah to inform her that some items are unavailable and offers her alternatives.",
+            "Sarah argues that they had a binding contract based on the initial proposal and her email."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Counter-offer",
+            "Acceptance",
+            "Contract Formation",
+            "Revocation of Offer"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC35",
+        "facts": [
+            "Alice is the owner of a vintage bookstore.",
+            "Bella is a friend of Alice who frequents the bookstore.",
+            "Alice mentioned to Bella that she has a valuable first edition of a classic novel she is considering selling.",
+            "Bella expressed interest in purchasing the first edition book.",
+            "Alice decided to sell the first edition book and contacted Bella about her decision.",
+            "Bella asked Alice to reserve the book for her as she needed a couple of days to gather the funds.",
+            "Alice agreed to reserve the book for Bella and assured her that she wouldn't sell it to anyone else during that time.",
+            "Bella paid a small deposit to reserve the book.",
+            "Alice received a higher offer from another customer after reserving the book for Bella.",
+            "Alice sold the book to the other customer and later informed Bella."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Breach of contract",
+            "Promissory estoppel"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC36",
+        "facts": [
+            "Sophia owns a boutique that sells handmade jewelry.",
+            "Sophia advertised a limited edition necklace for $300 on her website.",
+            "Lily expressed her interest in purchasing the necklace via email on Monday.",
+            "Lily requested a day to confirm her decision and asked Sophia not to sell the necklace to anyone else.",
+            "Sophia agreed to hold the necklace for Lily until the next day but implied the possibility of selling it to someone else if she did not hear back.",
+            "Lily did not respond to Sophia's email by the agreed deadline on Tuesday.",
+            "Emma visited the boutique and decided to buy the necklace, paying $300 for it.",
+            "Sophia sold the necklace to Emma and informed Lily via email that the necklace had been sold."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Breach of contract",
+            "Consideration",
+            "Time limits on offers"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC37",
+        "facts": [
+            "Alex is the owner of a small graphic design company.",
+            "Alex has been working with his long-term client, Blake, for several years.",
+            "Alex provides various design services for Blake's business.",
+            "Blake is considering expanding his business and opening a new branch in a different city.",
+            "Blake requires design work for the new branch, including branding, logo design, and marketing materials.",
+            "Blake proposes a profit-sharing arrangement with Alex where Alex would receive a percentage of the profits from the new branch.",
+            "Alex agrees to the profit-sharing arrangement without discussing specific terms.",
+            "Blake informs Alex a few weeks later that he has decided not to proceed with the new branch expansion.",
+            "Alex consulted with his attorney about enforcing the profit-sharing arrangement."
+        ],
+        "legal_concepts": [
+            "Profit-sharing arrangement",
+            "Promissory estoppel",
+            "Contractual relationship",
+            "Formal contract"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC38",
+        "facts": [
+            "Lila is a talented musician who has been playing the piano since childhood.",
+            "Lila met her childhood friend Max at a local cafe.",
+            "Max praised Lila's exceptional piano skills and offered to pay her $500 to perform at a private event.",
+            "Lila agreed to play at Max's event.",
+            "Max expressed gratitude and mentioned he would contact Lila with details.",
+            "Lila began to prepare for the performance, selecting her repertoire and practicing diligently.",
+            "Lila contacted Max several weeks later to inquire about the event's date and time.",
+            "Max responded vaguely, stating he hadn't finalized the event's details.",
+            "Lila became concerned about the lack of information as the event date was approaching.",
+            "As the event date approached, Lila reached out to Max again for confirmation.",
+            "Max stated that he had other arrangements and could not secure a venue for the event.",
+            "Max informed Lila that he would not be able to have her perform at the event anymore.",
+            "Lila turned down other opportunities in anticipation of Max's event."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Ambiguity in contract terms",
+            "Void contract",
+            "Promissory estoppel"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC39",
+        "facts": [
+            "Ethan is a skilled graphic designer.",
+            "Lily is an aspiring writer.",
+            "Lily approached Ethan for help in designing a book cover.",
+            "Ethan offered to design Lily's book cover for free.",
+            "Ethan worked for several days to create a design for Lily's book cover.",
+            "Lily expressed gratitude for Ethan's work on the book cover.",
+            "Lily's novel was published and received rave reviews.",
+            "Lily's book's success increased her popularity as an author.",
+            "Lily promised to buy Ethan a high-end computer as a token of appreciation.",
+            "Ethan sold his old computer to make space for the new one.",
+            "Lily later faced financial difficulties and informed Ethan she would not buy the computer.",
+            "Ethan is upset about losing the promised gift."
+        ],
+        "legal_concepts": [
+            "Gift promise",
+            "Consideration",
+            "Contractual obligation",
+            "Detrimental reliance",
+            "Charitable contribution doctrine"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC4",
+        "facts": [
+            "Alan owned an original 1886 edition of Kidnapped by Robert Louis Stevenson.",
+            "Alan told his friends that he intended to sell the book.",
+            "Cate expressed interest in buying the book.",
+            "Alan offered to sell the book to Cate for RM1000.",
+            "Alan instructed Cate to message his phone number if she wanted to accept the offer.",
+            "Instead of messaging Alan, Cate posted her letter of acceptance on 11/4/2023.",
+            "While Cate's letter was in transmission, Alan decided to sell the book to Davis who offered a higher price.",
+            "Alan sold the book to Davis before receiving Cate's letter of acceptance."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Revocation of offer",
+            "Postal rule of acceptance"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC40",
+        "facts": [
+            "Sophia is a minor and a talented pianist.",
+            "Alex approached Sophia to perform at a charity concert for local animal shelter.",
+            "Sophia agreed to perform at the concert as a gesture of support for Alex.",
+            "Alex agreed to treat Sophia to lunch as gratitude for her performance.",
+            "Sophia began preparing for her performance by practicing rigorously.",
+            "Sophia declined other performance opportunities to focus on the charity concert.",
+            "Sophia received an invitation to perform at a prestigious music festival on the same day as the charity concert.",
+            "Sophia expressed her desire to accept the music festival opportunity to Alex.",
+            "Alex proposed promoting Sophia's performance at the festival in return for her participation in the charity concert.",
+            "Sophia agreed to Alex's proposal and performed exceptionally well at the charity concert.",
+            "Alex's organization promoted Sophia's upcoming performance at the music festival.",
+            "The music festival was canceled on the day it was supposed to take place.",
+            "Sophia turned down other opportunities to focus on the music festival.",
+            "Sophia expressed her frustration and placed blame on Alex for the festival's cancellation.",
+            "Alex suggested collaborating on future events to make up for missed opportunities.",
+            "Sophia consulted a legal advisor regarding the situation."
+        ],
+        "legal_concepts": [
+            "Intention to create legal relations",
+            "Capacity to contract",
+            "Promise",
+            "Minor's ability to enter contracts",
+            "Remedies for losses"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC41",
+        "facts": [
+            "Sarah attended a local flea market where she found an antique necklace.",
+            "The necklace had a price tag of $500.",
+            "Sarah engaged in a conversation with the vendor, Alex.",
+            "Alex informed Sarah that the necklace was a rare piece from the 19th century.",
+            "Sarah asked Alex if the necklace had been appraised for authenticity and value.",
+            "Alex had not sought an appraisal but believed the necklace was valuable.",
+            "Sarah hesitated to purchase the necklace without more information.",
+            "Alex suggested consulting an appraiser to assess the necklace.",
+            "Alex committed to sharing the appraisal report with Sarah before finalizing the sale.",
+            "Alex received an appraisal report confirming the necklace's authenticity and estimated its value between $800 and $1000.",
+            "Alex contacted Sarah to inform her of the positive appraisal outcome.",
+            "Sarah offered to buy the necklace for $500 after receiving the appraisal report.",
+            "Alex confirmed the necklace was still available for purchase.",
+            "Emma, another buyer, showed interest in the necklace and offered to buy it for $600.",
+            "Alex informed Sarah of Emma's higher offer and gave her the opportunity to match it.",
+            "Sarah was unable to match Emma's offer due to budget constraints.",
+            "Alex sold the necklace to Emma for $600.",
+            "Sarah felt disappointed and believed Alex breached their agreement."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Breach of contract",
+            "Consideration",
+            "Expectation damages"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC42",
+        "facts": [
+            "Oakwood Construction Company is a reputable construction firm specializing in building residential properties.",
+            "Oakwood Construction Company acquired a contract to develop a housing project in a suburban area.",
+            "Oakwood Construction Company needs various construction materials, including timber, bricks, and tiles.",
+            "Oakwood Construction Company issued a public tender inviting suppliers to submit their offers.",
+            "The tender document outlines the specifications, quantities, and quality requirements for each material needed.",
+            "The tender document specifies the deadline for submitting bids and includes a contact person for inquiries.",
+            "TimberCraft Suppliers expressed interest in participating in the tender.",
+            "Plateau Consultancy expressed interest in participating in the tender.",
+            "TimberCraft Suppliers specializes in timber products.",
+            "Plateau Consultancy provides various consulting services but is prohibited from activities in the construction sector by its Constitution.",
+            "Both TimberCraft Suppliers and Plateau Consultancy submitted their bids to Oakwood Construction Company's procurement department by the deadline.",
+            "The bids from both suppliers included detailed information about materials, quantities, prices, and delivery schedules.",
+            "Oakwood's procurement team received the bids and acknowledged their receipt.",
+            "Oakwood Construction Company accepted TimberCraft Suppliers' bid for timber materials.",
+            "Oakwood Construction Company accepted Plateau Consultancy's bid for bricks.",
+            "Before finalizing contracts, both TimberCraft Suppliers and Plateau Consultancy discovered that Oakwood sourced tiles from a different supplier."
+        ],
+        "legal_concepts": [
+            "Public tender",
+            "Invitation to treat",
+            "Bid submission",
+            "Acceptance",
+            "Contract formation",
+            "Prohibited business activities"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC43",
+        "facts": [
+            "Lila possesses a rare and highly sought-after painting.",
+            "Lila places an advertisement on an online art marketplace with a price tag of $10,000.",
+            "Max makes an offer to buy the painting for $9,000.",
+            "Lila expresses that she is inclined to accept Max's offer.",
+            "Max informs Lila that he will transfer the payment within the next 24 hours.",
+            "Lila receives another message from Sam, who offers to buy the painting for $10,000.",
+            "Lila sends a message to Max stating she has reconsidered and will sell the painting to Sam.",
+            "Max believes he had a valid contract with Lila and threatens legal action for breach of contract.",
+            "Sam is waiting for Lila's response and has made arrangements for the painting's display."
+        ],
+        "legal_concepts": [
+            "Advertisement as an invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Counteroffer",
+            "Breach of contract",
+            "Legal consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC44",
+        "facts": [
+            "Alex is a talented musician who wants to pursue a full-time music career.",
+            "Alex dreams of recording his debut album but lacks funds for studio time and production.",
+            "Mia is a successful music producer who believes in Alex's talent.",
+            "Mia offers to produce Alex's album for free in exchange for 50% of the album's future profits.",
+            "Alex agrees to Mia's terms without hesitation.",
+            "They put their agreement into writing.",
+            "Mia dedicates significant time and resources to produce the album.",
+            "Mia arranges recording sessions, hires session musicians, engineers, and invests in high-quality production equipment.",
+            "The album is successful and generates profits.",
+            "Mia requests her share of the album's profits based on their agreement.",
+            "Alex claims that the agreement lacked consideration because Mia produced the album for free."
+        ],
+        "legal_concepts": [
+            "Consideration",
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Performance",
+            "Expectation damages",
+            "Enforceability of informal agreements"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC45",
+        "facts": [
+            "Mark and Sarah are close friends who often engage in friendly competitions.",
+            "Mark and Sarah decided to race each other in their respective cars on a public road.",
+            "During the race, Mark's car inadvertently bumped into the side of Sarah's car, causing minor damage to both vehicles.",
+            "Sarah believes that Mark's reckless driving caused the collision.",
+            "Mark acknowledges that he was at fault for the collision.",
+            "Mark offers to pay for the repairs to Sarah's car.",
+            "Mark apologizes to Sarah and expresses a desire to maintain their friendship.",
+            "Sarah appreciates Mark's willingness to cover the repair costs but requests an additional payment of $500 for distress.",
+            "Mark agrees to pay Sarah the additional $500.",
+            "Mark promises to transfer the payment to Sarah within a week.",
+            "Mark fails to transfer the additional $500 to Sarah after a week.",
+            "Sarah consults a lawyer to explore her options regarding the additional payment."
+        ],
+        "legal_concepts": [
+            "Negligence",
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Forbearance to sue"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC46",
+        "facts": [
+            "Eva, the owner of a small art gallery, is hosting an art exhibition to showcase local artists' work.",
+            "Eva sends out personalized invitations to various artists to display their pieces.",
+            "Mia receives an invitation from Eva and starts preparing her artwork for the exhibition.",
+            "Mia contacts Eva a week before the exhibition to discuss terms of participation.",
+            "Mia explains that she has been working tirelessly on her artwork and expects to gain recognition and sales from the event.",
+            "Eva assures Mia that her participation will provide exposure to a wide audience.",
+            "During the exhibition, Mia's artwork receives positive feedback and attention.",
+            "After the exhibition, Eva contacts Mia to express appreciation for her contribution.",
+            "Eva mentions she underestimated the positive response to Mia's artwork and believes Mia has benefited from the exposure.",
+            "Eva offers to pay Mia an additional amount as a token of gratitude for her outstanding artwork.",
+            "Mia accepts the additional amount offer graciously.",
+            "Several weeks later, Mia receives a letter from Eva's lawyer stating that the additional amount will not be paid.",
+            "Eva's lawyer argues that Mia's participation was a past consideration and therefore not enforceable as a contract."
+        ],
+        "legal_concepts": [
+            "Invitation to treat",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Past consideration",
+            "Contract enforceability"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC47",
+        "facts": [
+            "Emily, a renowned graphic designer, was invited to speak at a design conference organized by Creative Minds Co.",
+            "Creative Minds Co. offered to cover Emily's travel expenses, accommodation, and provide an honorarium of RM5,000 in exchange for her speaking at the conference.",
+            "Emily agreed to be the keynote speaker and confirmed her participation with the event organizers.",
+            "Emily prepared extensively for her presentation, spending countless hours researching and refining her slides.",
+            "On the day of the conference, Emily delivered a captivating speech that resonated with the audience.",
+            "Emily received enthusiastic feedback from attendees and fellow speakers after her presentation.",
+            "Creative Minds Co. held a small celebration dinner with Emily after the conference.",
+            "During the dinner, Creative Minds Co. offered to pay Emily an additional RM1,000 as a token of appreciation.",
+            "Emily expressed her gratitude for the unexpected bonus offer.",
+            "A few weeks later, Emily received an email from Creative Minds Co. stating they would not provide the additional RM1,000.",
+            "Creative Minds Co. argued that Emily's participation was past consideration, making the additional payment unenforceable."
+        ],
+        "legal_concepts": [
+            "Contract",
+            "Offer and Acceptance",
+            "Consideration",
+            "Past Consideration",
+            "Enforceability of Promises"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC48",
+        "facts": [
+            "Sophia is a high school student who wants to study astrophysics at a prestigious university.",
+            "Dr. Mitchell established a scholarship program to support students like Sophia.",
+            "Dr. Mitchell announced the scholarship program through a press release.",
+            "The scholarship offers full tuition coverage, living stipends, and research opportunities.",
+            "Sophia applied for the scholarship and received a congratulatory letter from Dr. Mitchell.",
+            "Sophia accepted the scholarship offer in writing.",
+            "Dr. Mitchell confirmed Sophia's acceptance via email, outlining the scholarship terms.",
+            "Sophia began her studies, excelling in courses and actively engaging in research.",
+            "Sophia maintained communication with Dr. Mitchell, updating him on her progress.",
+            "Sophia received an email stating that the foundation could no longer provide scholarship stipends due to financial constraints."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Breach of contract",
+            "Promissory estoppel",
+            "Expectation damages"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC49",
+        "facts": [
+            "Mia is an avid collector of antique jewelry.",
+            "Mia was looking for a particular vintage diamond ring to add to her collection.",
+            "Mia discovered that her best friend Liam, a local antique dealer, had the ring she desired.",
+            "Mia visited Liam's shop to express her interest in purchasing the ring.",
+            "Liam offered to sell the vintage diamond ring to Mia for a discounted price of $5,000.",
+            "Mia accepted to buy the ring at the price of $5,000.",
+            "Liam prepared the necessary paperwork for Mia to sign.",
+            "Liam assured Mia that he would have the ring ready for her to pick up by the next day.",
+            "Mia confirmed the purchase of the vintage diamond ring for $5,000 with Liam before leaving the shop.",
+            "The next day, Mia returned to Liam's shop to collect the ring.",
+            "Liam informed Mia that he had sold the ring to another collector for a higher price."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Breach of Contract",
+            "Mutual Assent"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC5",
+        "facts": [
+            "Ellie has lost her beloved cat.",
+            "Ellie put an advertisement on her personal blog advertising a reward of RM2000 for anyone who finds her cat.",
+            "Frank saw Ellie's advertisement.",
+            "Frank searched for the cat in the neighbourhood.",
+            "Frank found Ellie's cat.",
+            "Frank returned the cat to Ellie to claim his reward.",
+            "Ellie refused to pay Frank the reward."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Revocation of offer",
+            "Consideration"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC50",
+        "facts": [
+            "Ella is a 16 years old talented musician.",
+            "Ella has been dreaming of performing at a prestigious music festival for years.",
+            "Max, a local music producer, approached Ella after a concert.",
+            "Max expressed that he believed Ella had the talent to shine on a bigger stage.",
+            "Max promised to help Ella secure a slot at the upcoming Serenade Music Festival.",
+            "Ella was thrilled by Max's offer and took his words to heart.",
+            "Ella continued to practice and prepare for the festival, collaborating with other musicians and rehearsing extensively.",
+            "A week before the festival, Max called Ella to inform her that he could not secure her a slot.",
+            "Ella felt devastated and betrayed by Max's broken promise."
+        ],
+        "legal_concepts": [
+            "Promise",
+            "Reliance",
+            "Breach of contract",
+            "Estoppel",
+            "Minors and contractual capacity"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC51",
+        "facts": [
+            "Alex is an aspiring entrepreneur developing a mobile app for fitness enthusiasts.",
+            "Jordan is a seasoned software developer advising and assisting Alex in the app's development.",
+            "Alex promised Jordan 20% of the profits once the app generates substantial revenue.",
+            "The promise was made during a casual conversation at a cafe.",
+            "Jordan contributed technical expertise to the app's development.",
+            "The app was launched and became successful in the fitness community, generating revenue.",
+            "Jordan expressed hesitance about the agreement, citing lack of formal written documentation and clarity.",
+            "Alex is seeking legal advice regarding the enforceability of the informal agreement."
+        ],
+        "legal_concepts": [
+            "Contract formation",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Enforceability",
+            "Promises made in casual conversations",
+            "Reliance"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC52",
+        "facts": [
+            "Alice is a successful interior designer.",
+            "Benjamin is a skilled furniture craftsman.",
+            "Alice and Benjamin have been collaborating on various home improvement projects for several years.",
+            "Alice promised Benjamin a substantial bonus if they secure a high-profile client and the project's profit exceeds \u00a350,000.",
+            "The contract with the high-profile client resulted in a project profit of \u00a360,000.",
+            "Benjamin approached Alice to discuss the promised bonus after the successful project.",
+            "Alice expressed doubts about the promise, arguing that it lacks the necessary clarity and certainty for enforceability.",
+            "Alice contended that the promise was made in a casual conversation and the exact terms of the bonus were never specified."
+        ],
+        "legal_concepts": [
+            "Promise",
+            "Enforceability",
+            "Contract law",
+            "Reliance",
+            "Clarity and certainty of terms"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC53",
+        "facts": [
+            "Amir owns a successful event planning company.",
+            "Zara is a talented and sought-after photographer.",
+            "Amir and Zara have collaborated on numerous events.",
+            "Amir promised Zara a bonus of RM20,000 if their combined earnings exceed RM50,000 from a high-profile wedding contract.",
+            "They secured a prestigious contract for a celebrity wedding resulting in combined earnings of RM60,000.",
+            "Amir stated he would pay Zara the RM20,000 bonus once he finishes preparing the paperwork, by March 2023.",
+            "Zara has not received the promised bonus after several months.",
+            "Amir argues the promise lacks clarity and certainty for enforceability under Malaysian contract law.",
+            "Amir claims the promise was made in an informal setting and the exact terms were never explicitly defined.",
+            "Zara seeks legal advice to determine if Amir's informal promise is a legally binding agreement."
+        ],
+        "legal_concepts": [
+            "Promise",
+            "Bonus Agreement",
+            "Enforceability under contract law",
+            "Consideration",
+            "Reliance",
+            "Informal agreement",
+            "Express terms",
+            "Contract formation"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC54",
+        "facts": [
+            "Alex is an avid collector of rare comic books.",
+            "Morgan is a talented artist who creates custom comic book covers.",
+            "Morgan sent a text message to Alex proposing a custom comic book cover.",
+            "Alex received the text message but did not respond due to a busy workday.",
+            "Morgan sent a follow-up email with details about the custom comic book cover.",
+            "Alex failed to check his email for several days.",
+            "Alex eventually checked his email and responded to Morgan's proposal.",
+            "Morgan had already taken on another art project by the time Alex responded.",
+            "Alex insisted that Morgan fulfill the original proposal."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Communication of acceptance",
+            "Timing of offers and acceptances"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC6",
+        "facts": [
+            "Ellie has lost her beloved cat.",
+            "Ellie advertised a reward of RM2000 on her personal blog for the return of her cat.",
+            "Frank spotted the cat and recognized it as Ellie\u2019s cat.",
+            "Frank picked up the cat and returned it to Ellie without expecting a reward.",
+            "Frank's roommates showed him Ellie's advertisement after he returned the cat.",
+            "Frank realized he had missed out on the reward after seeing the advertisement.",
+            "Frank went to see Ellie the next day hoping to claim the reward.",
+            "Ellie refused to pay Frank the reward."
+        ],
+        "legal_concepts": [
+            "Unilateral Contract",
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Expectation of a Reward"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC7",
+        "facts": [
+            "Michelle wants to sell a vintage jewelry item passed down from her grandmother.",
+            "Michelle offered to sell the jewelry to her friend Alice for RM2000.",
+            "Alice indicated she would think about the offer.",
+            "Michelle stated she would keep the offer open for 5 days.",
+            "Two days later, Alice learned the jewelry is worth up to RM5000 at market price.",
+            "Alice wishes to accept the offer to buy the jewelry.",
+            "Michelle has already sold the jewelry to another friend."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Revocation of offer",
+            "Breach of contract"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC8",
+        "facts": [
+            "X has been suffering from a chronic disease for a period of time.",
+            "X decided to allocate her shares and make registrations accordingly before she dies.",
+            "X intends to transfer every property that she has to her son before death.",
+            "X wishes to transfer a car to a close friend of hers.",
+            "X and her close friend have been very good friends for many years."
+        ],
+        "legal_concepts": [
+            "Transfer of property",
+            "Intestate succession",
+            "Gift",
+            "Testamentary intent",
+            "Durable power of attorney"
+        ],
+        "unparsed_content": null
+    },
+    {
+        "ScenarioID": "FC9",
+        "facts": [
+            "Steve wants to buy a house from Fred that is priced at $500,000.",
+            "Fred offered to sell the house to Steve at a discounted price of $450,000.",
+            "Fred orally mentioned that Steve must promise to clean the house to qualify for the discounted price.",
+            "Steve agreed to clean the house in order to purchase it at the lower price due to his financial difficulties.",
+            "Steve approached Jane to purchase furniture for his future house.",
+            "Steve appealed to Jane to accept $200 for a couch originally priced at $300 as full settlement.",
+            "Jane accepted the smaller sum of $200 for the couch.",
+            "After cleaning the house, Steve informed Fred he was ready to purchase the bungalow at $450,000.",
+            "Fred refused to transfer the house to Steve unless he paid the original price of $500,000.",
+            "Jane later demanded full payment for the couch.",
+            "Steve sued for specific performance."
+        ],
+        "legal_concepts": [
+            "Offer",
+            "Acceptance",
+            "Consideration",
+            "Specific performance",
+            "Oral contracts",
+            "Mutual assent"
+        ],
+        "unparsed_content": null
+    }
+]

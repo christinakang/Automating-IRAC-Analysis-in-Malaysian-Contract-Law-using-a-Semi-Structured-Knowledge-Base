@@ -1,0 +1,81 @@
+[
+  {
+    "ScenarioID": "FC1",
+    "Topic": "offer and acceptance",
+    "Subtopic": "invitation to treat:advertisement&proposal&acceptance&revocation of acceptances",
+    "Scenario": "Vanessa is a vinyl records store owner...",
+    "Text_Tags": [
+      {
+        "selectedText": "Vanessa then immediately calls Niko to inform him that the vinyl was sold to someone else",
+        "selectedTag": "Notice of revocation"
+      },
+      {
+        "selectedText": "When he came back to collect the vinyl on Wednesday at 4pm",
+        "selectedTag": "The time when Niko wants to collect the vinyl"
+      },
+      {
+        "selectedText": "Ken",
+        "selectedTag": "The time when Niko wants to collect the vinyl"
+      },
+      {
+        "selectedText": "Niko",
+        "selectedTag": "offeror"
+      },
+      {
+        "selectedText": "\u201cFine, I will reserve the vinyl for you until Wednesday 8pm. If I don\u2019t hear from you by then, I will sell the vinyl for someone else\u201d.",
+        "selectedTag": "reply to the offer"
+      },
+      {
+        "selectedText": "She placed an advertisement on a social media platform selling a limited edition vinyl for the price of $500",
+        "selectedTag": "advertisements: invitation to treat"
+      },
+      {
+        "selectedText": "she receives a call from a customer, Niko, to reserve that vinyl",
+        "selectedTag": "reply to the advertisement"
+      }
+    ],
+    "Issues": "Was there a valid contract between Vanessa and Niko?",
+    "DecomQues": "1. Whether the advertisement put out by offeree was an invitation to treat or an offer?\n2. Whether there was an acceptance on the part of Vanessa?\n3. Whether Vanessa was bound to reserve the vinyl for Niko until Wednesday 8pm?\n4. Whether there was a communication/notice of revocation?",
+    "Sections": ["2a", "2d", "6a", "6b", "7a", "10.2", "26", "26"],
+    "RelatedCourtCase_pageNumList": [
+      "Eckhardt Marine GMBH v Sheriff, High Court of Malaya, Seremban & Ors [2001] 4 MLJ 4 (CA)[3/4]",
+      "Preston Corp Sdn Bhd v Edward Leong [1982] 2 MLJ 22 (FC)[2/4]",
+      "The Ka Wah Bank Ltd v Nadinusa Sdn Bhd [1998] 2 MLJ 350, FC[3/14]",
+      "Affin Bank Bhd v Mohd Kasim Ibrahim [2012] MLJU 1794[125/17]"
+    ],
+    "Analysis": "1. According to {Eckhardt Marine GMBH v Sheriff, High Court of Malaya, Seremban & Ors [2001] 4 MLJ 4 (CA)[3/4]},...",
+    "Conclusion": "There is no contract between Vanessa and Niko."
+  },
+  {
+    "ScenarioID": "FC10",
+    "Topic": "consideration",
+    "Subtopic": "past considerations in malaysia: past consideration is a good consideration",
+    "Scenario": "Kim hired a part time maid named Fatihah, and she was under a Maid Agency called MA company...",
+    "Text_Tags": [
+      {
+        "selectedText": "Kim",
+        "selectedTag": "promisor"
+      },
+      {
+        "selectedText": "Fatihah sought for an additional $20",
+        "selectedTag": "promise"
+      },
+      {
+        "selectedText": "Fatihah helped Kim to wash her car and made her lunch as she had already completed her job",
+        "selectedTag": "past consideration: voluntary act of promisee"
+      }
+    ],
+    "Issues": "Whether Fatihah\u2019s extra work is supported by valid considerations",
+    "DecomQues": "1. Whether Fatihah\u2019s action amount to a past consideration?\n2. Whether Fatihah\u2019s action under the request of the promisor (Kim)?\n3. Whether Fatihah\u2019s action (of washing the car and making her lunch) amount to valid consideration in order for her to claim the extra $20?",
+    "Sections": ["2d", "3", "8", "10.1", "13", "24", "24", "26", "26a", "26b", "26", "32", "33a", "64"],
+    "RelatedCourtCase_pageNumList": [
+      "JM WOTHERSPOON & CO LTD v HENRY AGENCY HOUSE [1962] 1 MLJ 86[1/4 ]",
+      "KEPONG PROSPECTING LTD & ORS v SCHMIDT [1968] 1 MLJ 170[1/6]",
+      "PAO ON AND OTHERS APPELLANTS AND LAU YIU LONG AND OTHERS RESPONDENTS [ON APPEAL FROM THE COURT OF APPEAL OF HONG KONG], [1980] A.C. 614[621 ]",
+      "GLASBROOK BROTHERS, LIMITED APPELLANTS; AND GLAMORGAN COUNTY COUNCIL AND OTHERS RESPONDENTS. [1925] A.C. 270[272]",
+      "SOUTH EAST ASIA INSURANCE BHD v NASIR IBRAHIM [1992] 2 MLJ 355[3/6]"
+    ],
+    "Analysis": "1. According to {Section 2d} and {KEPONG PROSPECTING LTD & ORS v SCHMIDT [1968] 1 MLJ 170[1/6]}...",
+    "Conclusion": "Fatihah's extra work is supported by valid considerations, she is able to claim the extra $20."
+  }
+]

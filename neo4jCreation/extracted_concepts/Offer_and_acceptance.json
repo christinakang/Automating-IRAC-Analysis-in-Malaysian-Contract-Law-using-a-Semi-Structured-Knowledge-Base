@@ -1,0 +1,24 @@
+{
+  "name": "Offer and Acceptance",
+  "relatedCases": [
+    {
+      "case_name": "Payne v Cave",
+      "content_summary": "Payne v Cave is a foundational case in contract law regarding the nature of bids at an auction and the concept of offer and acceptance.",
+      "facts": "The case involved an auction where the defendant, Cave, made a bid for goods (a quantity of cattle) being auctioned. After Cave's bid, but before the auction was concluded, he withdrew his bid. The plaintiff, Payne, argued that a contract was formed after Cave's bid was made, thereby bringing legal action to enforce the sale.",
+      "held": "The court held that no binding contract was created because the auction process was still ongoing and Cave's bid could be withdrawn before the auctioneer accepted it. The court reasoned that in an auction setting, a bid is an invitation to treat rather than a formal offer, meaning that the bidder can retract their bid before acceptance."
+    },
+    {
+      "case_name": "Lim Keng Siong v Yeoh Ah Tee",
+      "content_summary": "This case deals with contractual obligations and personal liability arising from a partnership agreement between the parties involved in a joint venture.",
+      "facts": "Lim Keng Siong and Yeoh Ah Tee entered into a partnership for a property development project. Disputes arose regarding the terms of their agreement, specifically regarding the financial contributions and profit-sharing mechanism. Yeoh Ah Tee contended that Lim had not fulfilled his financial obligations, while Lim argued that the partnership was not formed legally due to a lack of proper documentation.",
+      "held": "The court ruled in favor of Yeoh Ah Tee, holding that the partnership was valid despite the lack of written documentation. The court reasoned that both parties had acted in accordance with the understood terms of the agreement, and Lim's failure to meet his financial obligations constituted a breach of contract."
+    },
+    {
+      "case_name": "Edwards v Skyways Ltd",
+      "content_summary": "This case primarily deals with the issue of whether an agreement made during the employment process, which included a promise of additional payments upon redundancy, amounted to a binding contract.",
+      "facts": "Edwards was employed by Skyways Ltd and during the course of employment, the company indicated that it would provide redundancy payments over and above the statutory minimum. When Edwards was made redundant, Skyways Ltd did not honour the promised additional payments, leading to the legal dispute.",
+      "held": "The court held that the promise made by Skyways Ltd constituted a binding contract, as there was an intention to create legal relations and the terms of the agreement were clear. Therefore, the company was required to fulfill its obligation to pay the promised redundancy payments beyond the statutory minimum."
+    }
+  ],
+  "relatedSections": []
+}

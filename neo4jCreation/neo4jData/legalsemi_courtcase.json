@@ -1,0 +1,484 @@
+[
+        {
+            "case_name": "Eckhardt Marine GMBH v Sheriff, High Court of Malaya, Seremban & Ors",
+            "facts": [
+                "A motor vessel was arrested by the Sheriff of the High Court at Port Dickson.",
+                "The vessel was advertised for sale by the Sheriff.",
+                "Eckhardt Marine GMBH made an offer subject to conditions, including a deposit.",
+                "The deposit was paid, but the full payment was not made on time."
+            ],
+            "held": "The court held that the advertisement was an invitation to treat, not an offer. Therefore, no binding contract was formed, and the Sheriff was entitled to forfeit the deposit."
+        },
+        {
+            "case_name": "Preston Corp Sdn Bhd v Edward Leong",
+            "facts": [
+                "Preston Corp engaged Edward Leong for printing textbooks between March 1970 and September 1971.",
+                "Disputes arose over the ownership of film positives used in the printing process.",
+                "Preston Corp withheld payment for reproduction charges, claiming overcharges.",
+                "Edward Leong sued for the unpaid printing costs and reproduction charges."
+            ],
+            "held": "The court held that the quotations provided by Edward Leong were not binding offers but rather a supply of information. The film positives were found to be Preston Corp's property, and the appeal was allowed."
+        },
+        {
+            "case_name": "The Ka Wah Bank Ltd v Nadinusa Sdn Bhd",
+            "facts": [
+                "Nadinusa was granted banking facilities by The Ka Wah Bank.",
+                "Disputes arose regarding the settlement of the facilities.",
+                "A series of correspondences were exchanged between the parties' solicitors.",
+                "The case focused on whether a binding settlement agreement was reached between the parties."
+            ],
+            "held": "The Federal Court found that a valid compromise was reached between the parties based on the correspondences exchanged. The settlement was considered binding."
+        },
+        {
+            "case_name": "Affin Bank Bhd v Mohd Kasim Ibrahim",
+            "facts": [
+                "Mohd Kasim was employed by Affin Bank and disputes arose after the bank merged with Affin ACF.",
+                "Mohd Kasim was offered a new employment contract but disagreements followed regarding his employment terms.",
+                "The case dealt with issues related to contract renewal and employment law."
+            ],
+            "held": "The court held that Mohd Kasim's dismissal was valid and rejected his claim for unfair dismissal."
+        },
+        {
+            "case_name": "Glasbrook Brothers Ltd v Glamorgan County Council",
+            "facts": [
+                "During a miner's strike, the colliery manager asked the police for additional protection.",
+                "The police superintendent offered a mobile force, but the manager insisted on stationing officers, which required additional payment.",
+                "The manager refused to pay after the strike, claiming the police had a duty to provide protection."
+            ],
+            "held": "The House of Lords ruled that since the police provided services beyond their public duty, they had supplied good consideration. Therefore, the colliery had to pay for the additional protection."
+        },
+        {
+            "case_name": "Kepong Prospecting Ltd & Ors v Schmidt",
+            "facts": [
+                "Schmidt assisted in obtaining a mining permit for Kepong Prospecting Ltd.",
+                "The parties agreed that Schmidt would receive 1% of the sale price of all ore mined.",
+                "The agreement was later terminated, and Schmidt sued for the unpaid sum.",
+                "Kepong Prospecting claimed that the termination agreement relieved them of any liability."
+            ],
+            "held": "The court found that Schmidt had given consideration for the agreement and was entitled to claim the sum owed. However, Schmidt could not enforce the original agreement between other parties."
+        },
+        {
+            "case_name": "South East Asia Insurance Bhd v Nasir Ibrahim",
+            "facts": [
+                "Nasir Ibrahim was insured under a policy by South East Asia Insurance.",
+                "A dispute arose regarding the claim for compensation under the policy.",
+                "The insurer refused the claim based on alleged misrepresentation and breach of policy conditions."
+            ],
+            "held": "The court found that the insurer was entitled to refuse the claim due to a material breach of policy conditions. Nasir's appeal was dismissed."
+        },
+        {
+            "case_name": "Pao On v Lau Yiu Long",
+            "facts": [
+                "Pao On agreed to sell shares in his private company to Fu Chip, a public company owned by Lau Yiu Long.",
+                "The parties agreed that Pao On would not sell 60% of the shares for a year to prevent the market from being flooded.",
+                "Pao On later realized that this arrangement limited his profits if the share price increased, so he demanded indemnity for any drop in share price, which Lau agreed to.",
+                "When the share price fell, Lau refused to honor the indemnity agreement."
+            ],
+            "held": "The court ruled that past consideration, when requested, could be valid, and that there was no economic duress. The indemnity agreement was therefore enforceable."
+        },
+      {
+          "case_name": "Sri Kajang Rock Products Sdn Bhd v Mayban Finance Bhd & Ors",
+          "facts": [
+              "Sri Kajang Rock Products entered into agreements to extract materials.",
+              "Dispute arose regarding a lease agreement, claimed to be void due to the legality of the loan financing the project.",
+              "Questions arose about oral agreements between the parties."
+          ],
+          "held": "The court ruled that there was no valid contract due to the failure to meet key contractual elements, including the legality of the loan and the oral agreements in question."
+      },
+      {
+          "case_name": "Balfour v Balfour",
+          "facts": [
+              "Mr. Balfour and his wife returned to England while Mr. Balfour was on leave from his work in Ceylon (now Sri Lanka).",
+              "Mrs. Balfour developed an illness and stayed in England while Mr. Balfour returned to Ceylon.",
+              "Mr. Balfour orally agreed to send Mrs. Balfour £30 monthly for her support.",
+              "The couple later separated and divorced, and Mrs. Balfour sued to enforce the agreement."
+          ],
+          "held": "The court held that the agreement was made in a domestic context with no intention to create legal relations, so it was not enforceable as a contract."
+      },
+      {
+          "case_name": "Gould v Gould",
+          "facts": [
+              "The defendant was the claimant's husband. He promised to pay her £15 a week so long as his business was 'ok'.",
+              "He made these payments for two years, but then fell into arrears.",
+              "The claimant sued for the overdue payments, arguing that her husband was contractually bound to continue paying."
+          ],
+          "held": "The court held in favor of the defendant, ruling that the agreement was not legally binding due to the vague terms ('ok' business) and the domestic nature of the arrangement, indicating no intention to create legal relations."
+      },
+      {
+          "case_name": "Buckpitt v Oates",
+          "facts": [
+              "Buckpitt was injured as a passenger in Oates's car during a drive.",
+              "They were friends who shared informal driving arrangements, including sharing fuel costs.",
+              "Buckpitt sought to claim compensation for his injuries from Oates's car insurance."
+          ],
+          "held": "The court held that the arrangement was a social agreement with no intention to create legal relations. Therefore, Buckpitt could not claim compensation from Oates's insurance."
+      },
+      {
+          "case_name": "Guthrie Waugh Bhd v Malaiappan Muthuchumaru",
+          "facts": [
+              "Guthrie Waugh Bhd entered into a contract with Malaiappan Muthuchumaru for services related to the management of rubber estates.",
+              "Disputes arose over the payment due under a 'deed of arrangement' executed between the parties.",
+              "The question before the court was whether the contract and consideration, including past consideration, were valid and enforceable."
+          ],
+          "held": "The court held that past consideration is valid under Malaysian law, and the contract was enforceable. The deed of arrangement was not void, and Guthrie Waugh Bhd had to fulfill its obligations."
+      },
+      {
+          "case_name": "Confetti Records v Warner Music UK Ltd",
+          "facts": [
+              "Confetti Records composed a track called 'Burnin' which was used as a backing track by Warner Music UK Ltd.",
+              "Warner Music used the track without finalizing the licensing deal and superimposed rap lyrics over the track.",
+              "Confetti Records claimed that the rap lyrics, which referred to violence and drugs, distorted their original work and sought to claim derogatory treatment under copyright law."
+          ],
+          "held": "The court held that there was no derogatory treatment as the distortion was not prejudicial to Confetti's honor or reputation. The lyrics in question were not offensive, and no evidence was provided showing damage to the claimant's reputation."
+      },
+      {
+          "case_name": "Jones v Vernon Pools Ltd",
+          "facts": [
+              "Jones submitted two football pool entry coupons to Vernon Pools.",
+              "One coupon was a winning entry, but Vernon Pools claimed that they had not received it.",
+              "Jones claimed that the winning entry formed a contract, and Vernon Pools was obligated to pay him the prize."
+          ],
+          "held": "The court held that the entry form's terms—stating that the transaction was 'binding in honour only'—meant that there was no intention to create legal relations. Therefore, the claim was not legally enforceable, and Jones's claim was dismissed."
+      },
+      {
+          "case_name": "Edwards v Skyways Ltd",
+          "facts": [
+              "The claimant was an airline pilot who was being made redundant.",
+              "The airline company agreed to pay him an 'ex gratia' payment equivalent to the contributions he had made to the company pension fund if he withdrew his pension contributions.",
+              "The claimant agreed and withdrew his contributions, but the company later refused to make the payment."
+          ],
+          "held": "The court held that the agreement was legally binding, as it was made in a commercial context where there is a strong presumption of legal intention. The term 'ex gratia' did not negate this presumption, and the claimant was entitled to the payment."
+      },
+      {
+          "case_name": "Government of Malaysia v Gurcharan Singh & Ors",
+          "facts": [
+              "The Government of Malaysia entered into a contract with Gurcharan Singh for teacher training.",
+              "Gurcharan Singh breached the contract by resigning after 3 years and 10 months of the agreed 5-year service.",
+              "The Government sued for $11,500 to recover the cost of education."
+          ],
+          "held": "The court held that the contract, entered into while Gurcharan Singh was a minor, was void. However, the expenses were deemed 'necessaries' under the law, and Gurcharan Singh was liable for $2,683."
+      },
+      {
+          "case_name": "Merritt v Merritt",
+          "facts": [
+              "Mr. and Mrs. Merritt were married and jointly owned a home.",
+              "After Mr. Merritt left to live with another woman, the couple agreed that Mr. Merritt would pay £40 per month to Mrs. Merritt to cover the mortgage.",
+              "Mr. Merritt signed a document stating that once the mortgage was paid off, the house would be transferred to Mrs. Merritt's sole ownership.",
+              "When Mrs. Merritt completed the mortgage payments, Mr. Merritt refused to transfer the house."
+          ],
+          "held": "The court ruled that because the couple was separated, the agreement was intended to create legal relations. The agreement was legally enforceable, and Mrs. Merritt was entitled to full ownership of the house."
+      },
+      {
+          "case_name": "Malayan Flour Mills Bhd v Saw Eng Chee",
+          "facts": [
+              "Malayan Flour Mills entered into negotiations with Saw Eng Chee for the purchase of a parcel of land.",
+              "The parties discussed the terms of the sale, including a total price of RM470,000 for four lots of land.",
+              "A formal agreement was drafted, but the negotiations failed, and Malayan Flour Mills sought specific performance of the sale agreement."
+          ],
+          "held": "The court held that there was no concluded agreement as the formal agreement was never finalized, and the negotiations did not result in a binding contract."
+      },
+      {
+          "case_name": "R Natesan v K Thanaletchumi & Anor",
+          "facts": [
+              "The defendant, K Thanaletchumi, was a minor at the time of entering into a contract with the plaintiff, R Natesan.",
+              "Thanaletchumi falsely represented herself as a major, inducing Natesan to enter into the agreement.",
+              "Natesan later sued to enforce the contract after the defendant defaulted."
+          ],
+          "held": "The court held that despite the misrepresentation, Thanaletchumi was not estopped from pleading infancy. The contract was void due to her status as a minor."
+      },
+      {
+          "case_name": "Phang Swee Kim v Beh I Hock",
+          "facts": [
+              "Phang Swee Kim entered into an agreement with Beh I Hock to buy a piece of land for RM500.",
+              "The land was worth much more, but Beh I Hock initially agreed to the deal.",
+              "After discovering the actual value of the land, Beh I Hock refused to complete the sale, leading to a legal dispute."
+          ],
+          "held": "The court held that the inadequacy of consideration was immaterial. The agreement was valid because the consent of the promisor was freely given under Section 26 of the Contracts Act 1950."
+      },{
+          "case_name": "EMS Bowe v KFC Holdings & Anor",
+          "facts": [
+              "EMS Bowe submitted a tender to KFC Holdings for construction works.",
+              "KFC Holdings issued a draft letter of award to EMS Bowe, instructing them to order materials in advance.",
+              "No formal contract was signed, but EMS Bowe acted on KFC's instructions and incurred costs."
+          ],
+          "held": "The court held that a binding contract existed through acceptance by conduct, and EMS Bowe was entitled to claim compensation for the costs incurred based on KFC's instructions."
+      },
+      {
+          "case_name": "Carlill v Carbolic Smoke Ball Co",
+          "facts": [
+              "The Carbolic Smoke Ball Company advertised a product claiming it could prevent influenza, promising £100 to anyone who used the product as directed and still contracted the flu.",
+              "The company stated they had deposited £1000 with a bank to show their sincerity.",
+              "Mrs. Carlill used the product and still contracted influenza, leading her to claim the reward.",
+              "The company argued the advertisement was not a binding offer but merely 'sales puffery'."
+          ],
+          "held": "The Court of Appeal held that the advertisement constituted a unilateral offer to anyone who fulfilled its terms, and Mrs. Carlill had accepted the offer by using the product as instructed. The company was ordered to pay the £100 as the advertisement created a valid contract."
+      },
+      {
+          "case_name": "KGN Jaya Sdn Bhd v Pan Reliance Sdn Bhd",
+          "facts": [
+              "KGN Jaya appointed Pan Reliance as its agent to sell insurance policies.",
+              "There was no written agreement, but the appointment was implied from the facts and conduct of the parties.",
+              "Dispute arose regarding commission payments and Pan Reliance's authority to act on behalf of KGN Jaya."
+          ],
+          "held": "The court held that under the Contracts Act 1950, an agency agreement can be implied through conduct, and a written agreement is not required."
+      },{
+          "case_name": "Agromate (M) Sdn Bhd v Felcra Niaga Sdn Bhd",
+          "facts": [
+              "Agromate (M) Sdn Bhd and Felcra Niaga Sdn Bhd entered into negotiations for the sale and supply of fertilizers.",
+              "The negotiations were subject to the drafting of a formal contract, but the parties began executing the contract without finalizing the written terms.",
+              "A dispute arose concerning the obligations of each party, particularly over payment terms."
+          ],
+          "held": "The court held that the parties were bound by their conduct, even without a signed contract. The actions of the parties indicated a binding agreement."
+      },{
+          "case_name": "Low Kar Yit & Ors v Mohamed Isa & Anor",
+          "facts": [
+              "The defendant granted an option to the plaintiffs' agent to buy a piece of land.",
+              "The agreement was subject to a formal contract being drawn up and agreed upon by the parties.",
+              "The plaintiff exercised the option, but the defendant refused to sign the agreement."
+          ],
+          "held": "The court held that no concluded contract existed as the agreement was conditional upon the execution of a formal contract."
+      },{
+          "case_name": "In Re Tan Soh Sim, Deceased; Chan Lam Keong & 4 Ors v Tan Saw Keow & 3 Ors",
+          "facts": [
+              "The deceased, Tan Soh Sim, expressed a wish for her estate to be distributed among her adopted children.",
+              "An agreement was made by her legal next-of-kin to renounce their rights to the estate in favor of the adopted children.",
+              "Dispute arose regarding the validity of the agreement under Chinese family law."
+          ],
+          "held": "The court held that the agreement was invalid under Section 26 of the Contracts Act as there was no natural love and affection between the parties."
+      },{
+          "case_name": "Wong Hon Leong David v Noorazman bin Adnan",
+          "facts": [
+              "Wealth Sdn Bhd, a company owned by the appellant, sought to convert agricultural land into a housing estate.",
+              "The appellant requested the assistance of the respondent, who claimed to have connections with the Menteri Besar of Selangor.",
+              "The respondent helped secure approval for the land conversion, and the appellant agreed to pay RM268,888 for this service.",
+              "After receiving partial payment, the respondent sued for the remaining sum."
+          ],
+          "held": "The court held that there was valid consideration for the agreement, as the respondent had provided the agreed-upon service by securing the necessary approval. The appellant's defenses of lack of consideration and bribery were rejected, and judgment was given for the respondent."
+      },{
+          "case_name": "Choo Tiong Hin & Ors v Choo Hock Swee",
+          "facts": [
+              "The plaintiff, Choo Tiong Hin, adopted five sons and managed a family farm with them.",
+              "The family worked together on the farm, and there was an understanding that the wealth would be distributed equally among the adopted sons.",
+              "The plaintiff later sought to eject his adopted sons from the farm, claiming absolute ownership of the property."
+          ],
+          "held": "The court held that there was no intention to create legal relations, as the agreement between family members was a domestic arrangement. The adopted sons could not claim possession of the property."
+      },{
+          "case_name": "Seloga Sdn Bhd v UEM Gynisys Sdn Bhd",
+          "facts": [
+              "Seloga Sdn Bhd was engaged in a construction contract with UEM Gynisys Sdn Bhd.",
+              "The dispute arose over a 'pay-when-paid' clause, which conditioned payments to Seloga upon UEM Gynisys receiving payment from the employer.",
+              "Seloga argued that the payments were overdue as UEM had received payment from the employer but had not fulfilled their obligation to pay Seloga."
+          ],
+          "held": "The court ruled that the 'pay-when-paid' clause was clear, and UEM was required to pay Seloga within the stipulated time frame once they received payment from the employer. Seloga was entitled to the payments due."
+      },{
+          "case_name": "Stilk v Myrick",
+          "facts": [
+              "Stilk, a seaman, was contracted to work for £5 per month on a voyage from London to the Baltic and back.",
+              "Two crew members deserted during the voyage, leaving the ship undermanned.",
+              "The captain, Myrick, promised to divide the deserters' wages among the remaining crew members if they continued working.",
+              "After returning to London, Myrick refused to pay the extra wages, and Stilk sued for breach of contract."
+          ],
+          "held": "The court held that the promise to pay extra wages was not enforceable due to lack of consideration. The crew was already contractually bound to perform their duties, including handling emergencies like desertions."
+      },{
+          "case_name": "Williams v Roffey Bros & Nicholls (Contractors) Ltd",
+          "facts": [
+              "Roffey Bros was contracted to refurbish 27 flats and faced a penalty clause if the work was not completed on time.",
+              "Roffey Bros subcontracted the carpentry work to Williams for a fixed price, but Williams encountered financial difficulties and was unable to complete the work at the agreed price.",
+              "To avoid the penalty, Roffey Bros promised to pay Williams extra per flat completed. Williams continued working but stopped again when further payments were not made."
+          ],
+          "held": "The Court of Appeal ruled that although Williams was already contractually obliged to complete the work, Roffey Bros obtained a 'practical benefit' from the arrangement (avoiding penalties and securing work completion). This practical benefit constituted good consideration, making Roffey Bros' promise to pay more enforceable."
+      },{
+            "case_name": "Deutsche Bank (Malaysia) Bhd v MBF Holdings Bhd & Anor",
+            "facts": [
+                "Deutsche Bank entered into a financial agreement with MBF Holdings and MBF Card (the second respondent).",
+                "Dispute arose concerning whether a concluded contract existed for specific performance.",
+                "The agreement was signed by the plaintiffs but not by Deutsche Bank."
+            ],
+            "held": "The court held that the absence of a signed agreement by Deutsche Bank prevented specific performance under the Specific Relief Act 1950."
+        },{
+            "case_name": "LIM KENG SIONG & ANOR v YEO AH TEE",
+            "facts": [
+                "Parties were in negotiations for the sale of land.",
+                "A letter dated 10 March 1989 set out terms for sale and purchase.",
+                "Dispute arose whether this letter constituted a binding contract.",
+                "Defendant argued no contract existed as the sale and purchase agreement was unsigned and negotiations on terms continued."
+            ],
+            "held": "The court held that the letter did not form a binding contract as both parties had not fully agreed on the terms and conditions."
+        },
+    {
+        "case_name": "Re Selectmove Ltd",
+        "facts": [
+            "Company owed taxes to Inland Revenue.",
+            "Proposed a payment plan to an Inland Revenue officer.",
+            "No formal written acceptance of the proposal.",
+            "Company argued that the officer's silence amounted to acceptance."
+        ],
+        "held": "The court ruled that no contract was formed as silence does not constitute acceptance and no consideration was provided."
+    },
+    {
+        "case_name": "Payne v Cave",
+        "facts": [
+            "Defendant bid for an item at auction.",
+            "Withdrew the bid before the auctioneer accepted it by dropping the hammer.",
+            "Plaintiff argued the bid was binding once made."
+        ],
+        "held": "The court held that the bid could be revoked before the hammer fell, as the auctioneer's acceptance marks the formation of the contract."
+    },
+    {
+        "case_name": "Spencer v Harding",
+        "facts": [
+            "Defendants issued a circular inviting tenders for stock.",
+            "Claimant submitted the highest tender but it was not accepted.",
+            "Claimant argued the highest tender should have been accepted."
+        ],
+        "held": "The court held that the invitation to tender was not an offer but an invitation to treat, and there was no obligation to accept any tender."
+    },
+    {
+        "case_name": "Stilk v Myrick",
+        "facts": [
+            "Sailors contracted to complete a voyage.",
+            "After some sailors deserted, the captain promised the remaining crew extra wages to finish the trip.",
+            "Captain later refused to pay the extra wages."
+        ],
+        "held": "The court held that there was no additional consideration for the promise of extra wages, as the sailors were already contractually bound to complete the voyage."
+    },
+    {
+        "case_name": "Williams v Roffey Bros and Nicholls",
+        "facts": [
+            "Contractor agreed to pay a subcontractor extra money to finish work on time.",
+            "Subcontractor argued that the extra payment constituted a binding contract.",
+            "Contractor benefited from avoiding penalties for delays."
+        ],
+        "held": "The court held that the extra payment was enforceable because the contractor gained a practical benefit from the subcontractor’s timely completion of work."
+    },
+    {
+        "case_name": "Inland Revenue Commissioners v Fry",
+        "facts": [
+            "Defendant sent a cheque to settle a debt with a condition attached.",
+            "The Inland Revenue cashed the cheque but later claimed the condition was not binding.",
+            "Defendant argued that cashing the cheque amounted to acceptance of the terms."
+        ],
+        "held": "The court held that no binding contract was formed as the Inland Revenue did not have knowledge of the condition at the time of cashing the cheque."
+    },
+    {
+        "case_name": "NASH v. INMAN",
+        "facts": [
+            "Tailor sued a minor for payment of clothes.",
+            "The clothes were described as extravagant and unnecessary.",
+            "Minor argued that he was not liable due to his age."
+        ],
+        "held": "The court held that the contract was void as the clothes were not 'necessaries,' and thus the minor was not liable."
+    }, {
+        "case_name": "Low Kat Yit & Ors v Mohamed Isa & Anor",
+        "facts": [
+            "Plaintiffs were involved in a dispute over property rights.",
+            "Defendants claimed adverse possession over the land.",
+            "Plaintiffs argued that they were the rightful owners and the defendants had no legal claim."
+        ],
+        "held": "The court held that the defendants had acquired rights through adverse possession and dismissed the plaintiffs' claim."
+    },
+    {
+        "case_name": "Mahabuilders Berhad v Hotel Rasa Sayang Sdn Bhd",
+        "facts": [
+            "Mahabuilders Berhad entered into a contract with Hotel Rasa Sayang for the construction of a hotel.",
+            "Dispute arose regarding payment for construction works.",
+            "Hotel Rasa Sayang argued that the construction was substandard and refused to pay."
+        ],
+        "held": "The court ruled in favor of Mahabuilders Berhad, stating that the construction met contractual standards and payment was due."
+    },
+    {
+        "case_name": "Mohd Radwan Alami v Ibrahim bin Mohd Yusof & Ors",
+        "facts": [
+            "Plaintiff sought damages for personal injury following a car accident.",
+            "Defendant denied liability, claiming contributory negligence by the plaintiff.",
+            "Medical reports and witness testimonies were presented."
+        ],
+        "held": "The court found the defendant liable and awarded damages to the plaintiff, rejecting claims of contributory negligence."
+    },
+    {
+        "case_name": "Aldar For Construction and Architecture v Majlis Agama Islam Negeri Johor",
+        "facts": [
+            "Aldar For Construction was contracted by Majlis Agama Islam to build religious facilities.",
+            "Dispute arose over delays in construction and alleged breach of contract.",
+            "Majlis Agama Islam withheld payments, citing the delays."
+        ],
+        "held": "The court ruled that while delays occurred, Aldar was entitled to partial payment for completed works, and the remainder was to be settled after negotiations."
+    },
+    {
+        "case_name": "Macvilla Sdn Bhd v Mervyn Peter Guan Yin Hui & Anor",
+        "facts": [
+            "Macvilla Sdn Bhd sold a piece of property to the defendants.",
+            "Dispute arose over the validity of the contract and whether certain terms were fulfilled.",
+            "Defendants argued that the sale was void due to misrepresentation."
+        ],
+        "held": "The court upheld the validity of the sale contract, dismissing the defendants' claims of misrepresentation."
+    },
+    {
+        "case_name": "MLGH (Sabah) Sdn Bhd v Rainbow Bay Sdn Bhd",
+        "facts": [
+            "MLGH entered into a joint venture agreement with Rainbow Bay for property development.",
+            "Dispute arose over the distribution of profits from the venture.",
+            "Rainbow Bay argued that they were entitled to a greater share due to additional investments."
+        ],
+        "held": "The court held that the profit distribution should be in accordance with the original joint venture agreement, rejecting Rainbow Bay's claim for a greater share."
+    },
+    {
+        "case_name": "Newsholme Brothers",
+        "facts": [
+            "This case involved the liability of agents in signing contracts on behalf of principals.",
+            "An agent signed an agreement, but the principal claimed no authority was given for such a contract."
+        ],
+        "held": "The court held that the agent’s actions were binding on the principal, as the principal had given the agent apparent authority to act on their behalf."
+    },
+    {
+        "case_name": "JM WOTHERSPOON & CO LTD v HENRY AGENCY HOUSE",
+        "facts": [
+            "JM Wotherspoon sought damages for breach of contract against Henry Agency House.",
+            "Dispute arose over delivery of goods and fulfillment of contractual obligations.",
+            "Henry Agency House argued that force majeure prevented them from completing the contract."
+        ],
+        "held": "The court held that force majeure did not apply in this case and that Henry Agency House was liable for the breach of contract."
+    },
+    {
+        "case_name": "PHARMACEUTICAL SOCIETY OF GREAT BRITAIN v. BOOTS CASH CHEMISTS",
+        "facts": [
+            "The case involved whether the display of goods in a self-service pharmacy was an offer or an invitation to treat.",
+            "The plaintiff argued that Boots violated the Pharmacy and Poisons Act by allowing customers to select drugs without supervision."
+        ],
+        "held": "The court held that the display of goods was an invitation to treat, and the sale was completed only at the cash register, where supervision occurred, thus no violation of the Act."
+    },
+    {
+        "case_name": "INFINIA SERVICES SDN BHD v. AIANS AUTO ENGINEERING SDN BHD",
+        "facts": [
+            "Infinia Services contracted Aians Auto Engineering for the supply of auto parts.",
+            "Dispute arose over delays and defects in the supplied parts.",
+            "Aians Auto Engineering argued that external factors caused the delays."
+        ],
+        "held": "The court held that Aians Auto Engineering was liable for the delays and defects, as they were responsible for quality control and timely delivery."
+    },
+    {
+        "case_name": "Nagasari Unggul Sdn Bhd v Tee Chee Hong",
+        "facts": [
+            "Nagasari Unggul Sdn Bhd claimed damages for breach of a tenancy agreement by Tee Chee Hong.",
+            "The defendant argued that the termination of the lease was justified due to property defects."
+        ],
+        "held": "The court ruled in favor of Nagasari Unggul, stating that the lease was improperly terminated and awarded damages."
+    },
+    {
+        "case_name": "SIK HONG PHOTO SDN BHD v. CH'NG BENG CHOO",
+        "facts": [
+            "Sik Hong Photo Sdn Bhd sued Ch'ng Beng Choo for failing to pay for photography services rendered.",
+            "Ch'ng Beng Choo argued that the services were unsatisfactory and refused to pay."
+        ],
+        "held": "The court held in favor of Sik Hong Photo Sdn Bhd, stating that the defendant had no valid reason to withhold payment."
+    },
+    {
+        "case_name": "Baird Textiles Holdings Ltd v Marks & Spencer plc",
+        "facts": [
+            "Baird Textiles supplied clothing to Marks & Spencer for many years under an informal agreement.",
+            "Marks & Spencer terminated the relationship without notice, and Baird claimed breach of contract."
+        ],
+        "held": "The court held that there was no enforceable contract due to the lack of formal agreement on key terms such as duration and notice period."
+    }
+
+]

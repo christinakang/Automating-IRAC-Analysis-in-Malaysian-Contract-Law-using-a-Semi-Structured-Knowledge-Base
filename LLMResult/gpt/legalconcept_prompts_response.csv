@@ -1,0 +1,620 @@
+,exp1_response,exp2_response,exp3_response
+0,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'breach of contract']","['invitation to treat', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer', 'counter offer', 'postal acceptance', 'acceptance by conduct', 'acceptance, proposal conditions', 'offer and acceptance', 'communication of revocation', 'revocation lapse of time', 'proposal knowledge requirement', 'intention to create legal relations', 'capacity minors adults contracting with', 'notice proposal revocation']","1. Advertisement: Vanessa placed an advertisement on a social media platform to sell a limited edition vinyl.
+2. Invitation to treat: The advertisement can be considered an invitation to treat, as it is an invitation for customers to make an offer to purchase the vinyl.
+3. Offer: Niko called Vanessa to reserve the vinyl, which can be seen as an offer to purchase.
+4. Acceptance: Vanessa replied to Niko's offer, accepting his request to reserve the vinyl until a specific time.
+5. Communication of acceptance: Vanessa communicated her acceptance to Niko through their phone conversation.
+6. Revocation of offer: Vanessa later sold the vinyl to Ken and attempted to inform Niko about the revocation of her offer, but he was unreachable.
+7. Breach of contract: Niko claims that there was a breach of contract as Vanessa sold the vinyl to someone else after accepting his offer to reserve it.
+
+Selected legal concepts:
+- Advertisement
+- Invitation to treat
+- Offer
+- Acceptance
+- Communication of acceptance
+- Revocation of offer
+- Breach of contract"
+1,"['offer', 'acceptance', 'consideration']","['part time maid', 'Maid Agency', 'prescribed job scope', 'additional work', 'valid considerations']","['consideration', 'contractor', 'performance of existing duty', 'offer', 'acceptance', 'counter offer', 'revocation of offer', 'oral contract', 'part payment of debt', 'prescribed job scope']"
+2,"['promise', 'weekly allowance', 'breach of contract']","['agreement', 'consideration', 'promise', 'breach of contract']","Based on the given scenario, the useful legal concepts are:
+
+1. Agreement reduced into writing: The agreement between Henry and Willow was made through text messages, which can be considered as a form of writing.
+
+2. Intention to create legal relations: The intention of both parties to create a legally binding agreement can be inferred from their agreement to pay a weekly allowance and take care of their child.
+
+3. Breach of contract: Henry stopped transferring the money as promised, which can be seen as a breach of the contract.
+
+4. Consideration: The promise of paying a weekly allowance can be considered as consideration for Willow's agreement to continue living with Henry and taking care of their child.
+
+5. Valid contract: The main question revolves around whether there was a valid contract between Henry and Willow.
+
+Selected legal concepts:
+['Agreement reduced into writing', 'Intention to create legal relations', 'Breach of contract', 'Consideration', 'Valid contract']"
+3,"['offer', 'acceptance', 'consideration', 'revocation', 'specific performance']","['agreement', 'acceptance', 'consideration', 'intention to create legal relations', 'oral contract', 'specific performance']","Based on the given scenario, the following legal concepts are relevant:
+
+1. Agreement reduced into writing: Penny and Tina made an agreement, which was reduced into writing on a piece of paper.
+2. Consideration: The promise made by Penny to transfer the house to Tina in exchange for Tina's request for it to be written down.
+3. Intention to create legal relations: The intention of both Penny and Tina to create a legally binding agreement.
+4. Specific performance: Tina's desire to sue for specific performance, i.e., to enforce the transfer of the house.
+
+Selected legal concepts:
+['agreement, agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity', 'consideration, consideration act abstinence or promise promise', 'intention to create legal relations', 'specific performance']"
+4,"['offer', 'acceptance', 'notification of revocation']","['offer', 'condition', 'ex gratia payment', 'acceptance', 'revocation', 'legally binding contract']","- Acceptance
+- Communication of acceptance
+- Proposal conditions
+- Revocation of offer
+- Intention to create legal relations
+- Consideration
+- Past consideration
+- Performance of existing duty
+- Counter offer
+- Notice of revocation
+- Oral contract
+- Written contract
+- Offer
+- Offeree
+- Offeror
+- Revocation lapse of time"
+5,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'breach of agreement']","['capacity', 'advertisement', 'invitation to treat', 'minors', 'agreement', 'consideration', 'oral contracts', 'past consideration', 'performance of acceptance', 'promise', 'promissory estoppel', 'proposal', 'revocation of offer', 'third party offeree']","[capacity minors adults contracting with, invitation to treat, advertisement, consideration sufficiency part payment of debt malaysia in contracts act 1950, breach of agreement]"
+6,"['offer', 'acceptance', 'intention to create legal relations', 'capacity', 'mistake', 'revocation of offer']","['capacity minors adults contracting with', 'intention to create legal relations', 'offer', 'acceptance', 'consideration', 'communication of acceptance', 'revocation of offer', 'breach of agreement']","Based on the given scenario, the useful legal concepts that match with the scenario are:
+
+- Capacity (minors, adults contracting with)
+- Agreement (reduced into writing, terms of the contract)
+- Communication of proposal
+- Communication of acceptance
+- Consideration (sufficiency, past consideration)
+- Intention to create legal relations
+- Offer
+- Acceptance (by conduct)
+- Revocation of offer
+- Breach of agreement
+
+Selected legal concepts:
+
+['capacity minors adults contracting with', 'agreement,agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity', 'communication of a proposal', 'communication of acceptance', 'consideration rules,past consideration', 'intention to create legal relations', 'offer', 'acceptance by conduct', 'revocation of offer', 'breach of agreement']"
+7,"['contract', 'mutual agreement', 'training', 'performances', 'dance competitions', 'instructions', 'payment', 'breach of contract']","['capacity minors adults contracting with', 'agreement', 'consideration', 'performance of existing duty', 'breach of agreement']","Based on the given scenario, the useful legal concepts that match with the scenario are:
+
+1. Agreement: The agreement between Jude and Candy regarding the organization and scheduling of training, performances, and competitions, as well as the payment of fees and winnings.
+
+2. Contract: The contract between Jude and Candy, which outlines their mutual obligations and responsibilities.
+
+3. Performance Fees: The payment of ⅓ of Jude's winnings from competitions to Candy as part of the contract.
+
+4. Breach of Contract: Jude's refusal to follow Candy's instructions and participate in the International dance recital and Step Up! dance competition, which is considered a breach of the contract.
+
+5. Legal Validity: Whether the contract between Jude and Candy is legally binding.
+
+6. Obligations: Jude's obligation to follow Candy's instructions as part of the contract.
+
+7. Sue: Candy seeking to sue Jude for the breach of contract.
+
+Selected legal concepts in Python list format: 
+['agreement', 'contract', 'performance fees', 'breach of contract', 'legal validity', 'obligations', 'sue']"
+8,"['offer', 'acceptance', 'invitation to treat', 'notification of revocation', 'breach of contract']","['proposal', 'acceptance', 'offer', 'communication of acceptance', 'revocation of offer', 'invitation to treat', 'counter offer', 'intention to create legal relations', 'breach of contract']","Based on the given scenario, the following legal concepts are relevant:
+
+- Acceptance
+- Communication of acceptance
+- Proposal
+- Counter offer
+- Revocation of offer
+- Invitation to treat
+- Intention to create legal relations
+- Breach of contract
+- Oral contracts
+- Past consideration
+
+Python list of selected legal concepts:
+['acceptance', 'communication of acceptance', 'proposal', 'counter offer', 'revocation of offer', 'invitation to treat', 'intention to create legal relations', 'breach of contract', 'oral contracts', 'past consideration']"
+9,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['advertisement', 'invitation to treat', 'proposal', 'counter offer', 'acceptance', 'communication of acceptance', 'age of minor contractor', 'capacity minors adults contracting with', 'intention to create legal relations', 'false representation of age', 'breach of contract']","The legal concepts that are applicable to the given scenario are:
+
+1. Advertisement - Lowel puts up an advertisement to sell her book.
+2. Invitation to Treat - The advertisement is an invitation to treat, inviting potential buyers to make an offer.
+3. Offer - Nina makes an offer to buy the book at RM500.
+4. Counter Offer - Lowel makes a counter offer to sell the book at RM700.
+5. Acceptance - Nina accepts the counter offer and agrees to buy the book at RM700.
+6. Intention to Create Legal Relations - Lowel and Nina have the intention to create a legal relationship by entering into a contract.
+7. Capacity (Minors) - Nina is a minor and therefore lacks the capacity to enter into a contract.
+8. Misrepresentation - Nina lies about her age, which is a misrepresentation.
+9. Breach of Contract - Nina confesses that she cannot pay for the book, which may amount to a breach of contract.
+
+Based on these legal concepts, the useful legal concepts for this scenario are: [Advertisement, Invitation to Treat, Offer, Counter Offer, Acceptance, Intention to Create Legal Relations, Capacity (Minors), Misrepresentation, Breach of Contract]"
+10,"['offer', 'acceptance', 'insufficient consideration', 'contract', 'lack of capacity']","['acceptance', 'consideration', 'capacity', 'proposal', 'offer', 'performance of acceptance', 'revocation of offer']","Selected legal concepts for the scenario:
+
+- Agreement
+- Consideration
+- Capacity (Minors)
+- Intention to create legal relations
+- Proposal
+- Acceptance
+- Revocation of offer
+- Insufficient consideration
+- Lack of capacity (Minor)"
+11,"['offer', 'acceptance', 'revocation', 'contract']","['proposal', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer']","Based on the given scenario, the following legal concepts are relevant:
+
+1. Acceptance by conduct
+2. Communication of acceptance
+3. Communication of revocation
+4. Proposal
+5. Counter offer
+6. Offer
+7. Revocation of offer
+
+Selected legal concepts:
+['Acceptance by conduct', 'Communication of acceptance', 'Communication of revocation', 'Proposal', 'Counter offer', 'Offer', 'Revocation of offer']"
+12,"['contract', 'employment contract', 'agreement', 'invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['employment contract', 'offer', 'acceptance', 'consideration', 'breach of contract', 'promise', 'award', 'forgetfulness', 'buy now pay later basis', 'threat of legal action']","The useful legal concepts that match with the given scenario are:
+
+1. Agreement reduced into writing: The writing alone can be looked at as containing the terms of the contract and has legal validity.
+2. Capacity - Minors: The ability of minors to enter into contracts and the exceptions to their inability to contract.
+3. Consideration: The exchange of something of value between parties to create a legally binding agreement.
+4. Intention to create legal relations: The intention of the parties to create a legally binding agreement.
+5. Oral contracts: Making contracts orally.
+6. Past consideration: The token of gratitude offered after a party has performed an act.
+7. Promissory estoppel: The reliance on a promise made by one party to another, which may be enforceable even without consideration.
+8. Revocation of offer: The withdrawal of an offer before it is accepted.
+9. Unsound mind: The capacity of individuals with unsound minds to enter into contracts.
+10. Invitation to treat: An invitation for others to make an offer, rather than an actual offer.
+
+Selected legal concepts: ['agreement reduced into writing', 'capacity - minors', 'consideration', 'intention to create legal relations', 'oral contracts', 'past consideration', 'promissory estoppel', 'revocation of offer', 'unsound mind', 'invitation to treat']"
+13,"['invitation to treat', 'offer', 'acceptance', 'revocation', 'breach of contract']","['advertisement', 'invitation to treat', 'proposal', 'offer', 'counter offer', 'acceptance', 'communication of acceptance', 'communication of revocation', 'revocation of offer', 'capacity (minors)', 'intention to create legal relations', 'past consideration', 'promise', 'promissory estoppel', 'breach of contract']","The legal concepts that are relevant to the given scenario in Malaysia are:
+
+1. Advertisement: Raquel's advertisement on her Facebook page.
+2. Invitation to treat: The advertisement is an invitation to treat, inviting potential buyers to make offers.
+3. Offer: Chelsea's text message offering to buy the furniture at RM1000.
+4. Counter offer: Raquel's response to Chelsea's offer, stating the lowest price she is willing to sell at.
+5. Acceptance: Chelsea's consideration of Raquel's counter offer.
+6. Minor capacity: Chelsea's age of 15 years old, which affects her capacity to enter into a contract.
+7. Intention to create legal relations: The question of whether there was an intention to create legal relations between Raquel and Chelsea.
+8. Revocation of offer: Raquel's message to Chelsea informing her that she is no longer selling the furniture at RM7000.
+9. Promissory estoppel: Raquel's promise to keep the offer open for 7 days, which Chelsea argues amounts to a contract.
+10. Agreement: The agreement between Raquel and Portia for the sale of the furniture at a discounted price.
+
+Selected legal concepts: ['Advertisement', 'Invitation to treat', 'Offer', 'Counter offer', 'Acceptance', 'Minor capacity', 'Intention to create legal relations', 'Revocation of offer', 'Promissory estoppel', 'Agreement']"
+14,"['offer', 'acceptance', 'consideration', 'promissory estoppel', 'invitation to treat', 'contract']","['offer', 'acceptance', 'consideration', 'reduced rate', 'promise', 'reliance', 'rent', 'normal rate', 'rent-free', 'tenancy agreement', 'secondary school', 'dishes', 'payment']","Based on the given scenario, the following legal concepts are relevant:
+
+1. Offer and acceptance
+2. Consideration
+3. Intention to create legal relations
+4. Promissory estoppel
+5. Capacity (minors)
+6. Oral contracts
+7. Invitation to treat
+8. Counter offer
+9. Revocation of offer
+
+Selected legal concepts:
+['Offer and acceptance', 'Consideration', 'Intention to create legal relations', 'Promissory estoppel', 'Capacity (minors)', 'Oral contracts', 'Invitation to treat', 'Counter offer', 'Revocation of offer']"
+15,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'contract formation', 'breach of contract', 'consideration']","['invitation to treat', 'offer', 'counter offer', 'acceptance', 'communication of acceptance', 'revocation of offer', 'negotiation', 'contract', 'consideration', 'renovation', 'additional payment', 'breach of contract']","The useful legal concepts that match with the given scenario are:
+
+- Offer
+- Acceptance
+- Counter offer
+- Revocation of offer
+- Contract formation
+- Consideration
+- Performance of existing duty
+- Intention to create legal relations
+- Capacity to contract
+- Oral contract
+- Past consideration
+- Promissory estoppel
+
+Python list:
+['offer', 'acceptance', 'counter offer', 'revocation of offer', 'contract formation', 'consideration', 'performance of existing duty', 'intention to create legal relations', 'capacity to contract', 'oral contract', 'past consideration', 'promissory estoppel']"
+16,"['promise', 'offer', 'acceptance', 'contract']","['promise', 'consideration', 'advertisement', 'invitation to treat', 'capacity (minors)', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer', 'contract formation', 'intention to create legal relations', 'contractual duty', 'oral contract', 'past consideration', 'counter offer', 'negotiations', 'statement to be expression', 'refusal to pay', 'reply to the offer', 'requirement', 'third party offeree']","Based on the given scenario, the relevant legal concepts are:
+
+- Promise
+- Consideration
+- Contract (Formation)
+- Advertisement
+- Minor capacity
+- Revocation of offer
+- Communication of acceptance
+
+Here is the Python list for the selected legal concepts:
+
+['promise', 'consideration', 'contract (formation)', 'advertisement', 'minor capacity', 'revocation of offer', 'communication of acceptance']"
+17,"['offer', 'acceptance', 'subject to contract', 'notification of revocation', 'delusion episode', 'contract']","['acceptance', 'counter offers', 'proposal', 'communication of acceptance', 'communication of revocation', 'invitation to treat', 'subject to contract', 'delusion', 'mental illness', 'offer', 'acceptance letter']","[acceptance, acceptance by conduct, acceptance prescribed means, acceptance proposal conditions, acceptance revocation, acceptance, absolute and unqualified case example, acceptance, communication of completion, acceptance, contracts act 1950 s 2b, acceptance, postal acceptance, contracts act 1950 s 42, acceptance, postal acceptance, limitation of rule, acceptance, proposal conditions, acceptance, rules redundancy of prescribed, acceptance method, adult contractor, advertisement, advertisements, invitation to treat, advertisement, case applying principles, age of minor contractor, agreement, agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity, auctions, invitation to treat or proposal, australia promissory estoppel, 1980s arrival and early use, breach of agreement, capacity minors adults contracting with, capacity, minors, exceptions to inability to contract, capacity, unsound mind sound, communication of a proposal, communication of acceptance, communication of an acceptance is completed, communication of revocation, condition, conditions precedent, proposal revocation by unfulfilled, case examples, consideration, consideration act abstinence or promise promise, consideration executory case examples, consideration rules, past consideration, common law, consideration rules, past consideration, malaysia, consideration rules, sufficiency requirement see consideration sufficiency, consideration rules, terms see terms of contract, consideration see also promissory estoppel basic element of contract, consideration see also promissory estoppel, executed, executory, consideration sufficiency natural love and affection good consideration in malaysia, consideration sufficiency part payment of debt malaysia in contracts act 1950, consideration sufficiency for, bearance to sue abstinence, consideration sufficiency, inadequate consideration, immaterial, consideration sufficiency, performance of existing duty, contractual duty to promisor, consideration sufficiency, performance of existing duty, existing contractual duty to third party, consideration sufficiency, value of consideration, inadequacy immaterial, contractor, contracts oral contracts, contracts see also agreements acceptance subject to contract, contracts see also agreements, failure, counter offer, counter offers, modification of initial proposal by proposee, counter offers, negotiations, reply to the offer, fulfilment of condition, husband and wife, ignorant of offer, intention to create legal relations, intention to create legal relations family members agreement, intention to create legal relationship family members agreement between social and domestic agreements, intention to create legal relationship social and domestic agreement, intention to create legal relationship uncertainty as contrary evidence, intention to create legal relationship, businesses, intention to"
+18,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'consideration']","['invitation to treat', 'proposal', 'acceptance', 'communication of acceptance', 'counter offer', 'consideration', 'intention to create legal relations']","[invitation to treat, offer, communication of acceptance, counter offer, consideration, revocation of offer]"
+19,"['offer', 'acceptance', 'revocation', 'contract']","['acceptance', 'proposal', 'communication of acceptance', 'revocation of offer']","Based on the given scenario, the following legal concepts are relevant:
+
+1. Offer
+2. Acceptance
+3. Communication of Acceptance
+4. Revocation of Offer
+
+Python List: ['offer', 'acceptance', 'communication of acceptance', 'revocation of offer']"
+20,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'valid contract']","['invitation to treat', 'offer', 'acceptance', 'counter offer', 'communication of acceptance', 'revocation of offer', 'consideration', 'intention to create legal relations', 'capacity', 'advertisement', 'auctions', 'tenders', 'oral contracts', 'past consideration', 'promissory estoppel']","Based on the given scenario, the following legal concepts are relevant:
+
+- Acceptance by conduct
+- Advertisement
+- Auctions
+- Capacity (minors)
+- Communication of acceptance
+- Communication of revocation
+- Consideration
+- Counter offer
+- Invitation to treat
+- Offer
+- Postal acceptance
+- Proposal
+- Revocation of offer
+
+Selected legal concepts:
+['Acceptance by conduct', 'Advertisement', 'Auctions', 'Capacity (minors)', 'Communication of acceptance', 'Communication of revocation', 'Consideration', 'Counter offer', 'Invitation to treat', 'Offer', 'Postal acceptance', 'Proposal', 'Revocation of offer']"
+21,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['tender', 'invitation to treat', 'offer', 'bid', 'acceptance', 'communication of acceptance', 'counter offer', 'modification of initial proposal', 'performance of existing duty', 'revocation of offer', 'consideration', 'past consideration', 'promissory estoppel', 'intention to create legal relations']","- Invitation to treat
+- Offer
+- Acceptance
+- Communication of acceptance
+- Counter offer
+- Modification of initial proposal by proposee
+- Performance of existing duty
+- Promissory estoppel
+- Revocation of offer
+- Third party offeror
+
+Selected legal concepts:
+['Invitation to treat', 'Offer', 'Acceptance', 'Communication of acceptance', 'Counter offer', 'Modification of initial proposal by proposee', 'Performance of existing duty', 'Promissory estoppel', 'Revocation of offer', 'Third party offeror']"
+22,"['invitation to treat', 'offer', 'acceptance']","['advertisement', 'invitation to treat', 'knowledge of offer', 'communication of offer', 'acceptance by conduct', 'consideration', 'intention to create legal relations', 'revocation of offer']","Selected legal concepts:
+1. Advertisement
+2. Invitation to treat
+3. Offer
+4. Acceptance
+5. Communication of acceptance
+6. Consideration
+7. Intention to create legal relations
+8. Ignorant of offer
+9. Promissory estoppel
+10. Revocation of offer"
+23,"['contract', 'age', 'invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['capacity', 'minor', 'oral contracts', 'consideration', 'adequacy of consideration', 'performance of existing duty', 'revocation of offer', 'invitation to treat', 'intention to create legal relations']","- Capacity (minors, adults contracting with)
+- Misrepresentation (lying about age)
+- Intention to create legal relations
+- Offer and acceptance
+- Consideration
+- Counter offer
+- Revocation of offer
+
+Selected legal concepts: [capacity minors adults contracting with, misrepresentation, intention to create legal relations, offer and acceptance, consideration, counter offer, revocation of offer]"
+24,"['offer', 'acceptance', 'negotiation', 'invitation to treat', 'notification of revocation', 'valid contract']","['advertisement', 'offer', 'proposal', 'counter offer', 'communication of acceptance', 'communication of revocation', 'meeting of minds', 'termination of proposal', 'rights of third parties']","The legal concepts that are relevant to the given scenario in Malaysia are:
+
+1. Advertisement: Max's advertisement to sell the guitar.
+2. Invitation to treat: Lena's expression of interest in purchasing the guitar.
+3. Proposal: Lena's proposal to buy the guitar at RM2000 and Max's counterproposal at RM2500.
+4. Communication of proposal: Lena's request to inspect the guitar in person.
+5. Acceptance: Max's agreement to meet Lena and schedule a meeting.
+6. Revocation of offer: Max's unexpected death before the scheduled meeting.
+7. Termination of proposal: The impact of Max's death on the proposal to sell the guitar.
+8. Rights of claim: Lena's rights to claim the guitar from Max's family.
+
+Selected legal concepts: ['Advertisement', 'Invitation to treat', 'Proposal', 'Communication of proposal', 'Acceptance', 'Revocation of offer', 'Termination of proposal', 'Rights of claim']"
+25,"['invitation to treat', 'offer', 'acceptance']","['acceptance by conduct', 'agreement', 'consideration', 'executed', 'executory', 'oral contract', 'performance of acceptance', 'promise', 'promissory estoppel', 'past consideration', 'third party offeree']","Based on the given scenario, the following legal concepts are relevant:
+
+1. Agreement
+2. Consideration
+3. Promissory estoppel
+4. Performance of existing duty
+5. Oral contract
+6. Past consideration
+
+Selected legal concepts:
+['Agreement', 'Consideration', 'Promissory estoppel', 'Performance of existing duty', 'Oral contract', 'Past consideration']"
+26,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'verbal agreement', 'valid and binding contract']","['invitation to treat', 'proposal', 'acceptance', 'communication of acceptance', 'counter offer', 'revocation of offer', 'performance of acceptance', 'consideration', 'intention to create legal relations']","- Acceptance
+- Communication of acceptance
+- Proposal
+- Counter offer
+- Revocation of offer
+- Performance of existing duty
+- Capacity (minor)
+- Intention to create legal relations
+- Invitation to treat
+- Oral contract
+- Past consideration
+- Promissory estoppel
+- Reply to the offer
+- Requirement
+- Third party offeree"
+27,"['offer', 'acceptance', 'notification of revocation', 'binding contract']","['invitation to treat', 'proposal', 'offer', 'acceptance', 'counter offer', 'revocation of offer', 'communication of acceptance', 'communication of revocation', 'fulfilment of condition', 'modification of initial proposal', 'binding contract']","Based on the given scenario, the relevant legal concepts include:
+1. Acceptance by conduct
+2. Acceptance, communication of completion
+3. Acceptance, proposal conditions
+4. Advertisement, invitation to treat
+5. Communication of a proposal
+6. Communication of acceptance
+7. Communication of revocation
+8. Counter offer
+9. Fulfillment of condition
+10. Intention to create legal relations
+11. Offer
+12. Revocation of offer
+13. Second offeree
+14. Third party offeree
+
+Selected legal concepts:
+['Acceptance by conduct', 'Acceptance, communication of completion', 'Acceptance, proposal conditions', 'Advertisement, invitation to treat', 'Communication of a proposal', 'Communication of acceptance', 'Communication of revocation', 'Counter offer', 'Fulfillment of condition', 'Intention to create legal relations', 'Offer', 'Revocation of offer', 'Second offeree', 'Third party offeree']"
+28,"The relevant legal concepts in this scenario include:
+
+1. Offer: Alice's mention of her intention to sell the first edition book to Bella can be considered an offer.
+
+2. Acceptance: Bella expressed her interest in purchasing the book and asked Alice to inform her if she decides to sell it. This can be seen as Bella accepting Alice's offer.
+
+3. Revocation: Alice informed Bella of her decision to sell the book and Bella paid a deposit to reserve it. This creates a contract between Alice and Bella, and Alice cannot revoke her offer once Bella has accepted it.
+
+4. Breach of contract: If Alice sold the book to the other customer after reserving it for Bella, she would be breaching her contract with Bella.
+
+Based on these legal concepts, it appears that Alice may have breached her contract with Bella by selling the book to someone else after reserving it for Bella.","['invitation to treat', 'proposal', 'acceptance', 'communication of acceptance', 'consideration', 'promise', 'revocation of offer', 'breach of contract']","Based on the given scenario, the following legal concepts are applicable:
+
+1. Offer and acceptance
+2. Communication of acceptance
+3. Revocation of offer
+4. Deposit
+5. Breach of contract
+6. Promissory estoppel
+
+Selected legal concepts:
+['Offer and acceptance', 'Communication of acceptance', 'Revocation of offer', 'Deposit', 'Breach of contract', 'Promissory estoppel']"
+29,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'contract']","['advertisement', 'invitation to treat', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer', 'counter offer', 'breach of contract']","The legal concepts that match with the given scenario are:
+
+1. Advertisement: Sophia puts up an advertisement on her website offering a limited edition necklace for $300.
+
+2. Invitation to treat: The advertisement can be considered an invitation to treat as it is an invitation for customers to make an offer to purchase the necklace.
+
+3. Offer: Lily expresses her interest in purchasing the necklace by sending an email to Sophia. Sophia responds to Lily's email, stating that she will hold the necklace for her until the next day.
+
+4. Acceptance: Sophia's email to Lily can be seen as an acceptance of Lily's offer to purchase the necklace.
+
+5. Revocation of offer: Sophia informs Lily in her email that if she doesn't hear from her by the next day, she might consider selling the necklace to another customer.
+
+6. Communication of acceptance: Lily doesn't respond to Sophia's email within the agreed time frame, and Sophia sells the necklace to another customer. Sophia later sends an email to Lily, informing her that the necklace has been sold to someone else.
+
+7. Breach of contract: Lily claims that there was a contract based on the email exchange, and Sophia breached the contract by selling the necklace to someone else.
+
+Based on these legal concepts, the selected legal concepts list would be:
+
+['advertisement', 'invitation to treat', 'offer', 'acceptance', 'revocation of offer', 'communication of acceptance', 'breach of contract']"
+30,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'promissory estoppel']","['promissory estoppel', 'pre-existing contractual relationship']","Based on the given scenario, the useful legal concepts that match with the scenario are:
+
+1. Proposal: Blake's suggestion of a profit-sharing arrangement.
+2. Acceptance: Alex's agreement to the profit-sharing arrangement.
+3. Promissory Estoppel: The principle that Alex considers using to enforce the profit-sharing arrangement.
+4. Contract: The potential contractual relationship between Alex and Blake.
+5. Pre-existing Contractual Relationship: The requirement for promissory estoppel to apply.
+6. Doctrine of Promissory Estoppel: The legal concept that Alex's attorney advises him about.
+
+Selected legal concepts:
+['Proposal', 'Acceptance', 'Promissory Estoppel', 'Contract', 'Pre-existing Contractual Relationship', 'Doctrine of Promissory Estoppel']"
+31,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'promise', 'contract', 'void ab initio']","['acceptance', 'communication of acceptance', 'proposal', 'counter offer', 'revocation of offer', 'void ab initio']","[acceptance, communication of completion, acceptance, contracts act 1950 s 2b, acceptance, proposal conditions, acceptance, rules redundancy of prescribed, acceptance method, advertisement, invitation to treat, agreement, consideration, consideration sufficiency for, bearance to sueabstinence, consideration sufficiency, performance of existing duty, contractual duty to promisor, contractor, contracts oral contracts, intention to create legal relations, invitation to treat, minor capacity, notice of revocation, offer, revocation of offer]"
+32,"['invitation to treat', 'offer', 'acceptance', 'consideration', 'promise', 'revocation', 'breach of contract']","['offer', 'acceptance', 'consideration', 'promissory estoppel', 'intention to create legal relations']","Based on the given scenario, the following legal concepts are relevant:
+
+1. Offer: Ethan's offer to design the book cover for Lily free of charge.
+2. Acceptance: Lily's acceptance of Ethan's offer by expressing her gratitude and being impressed with his work.
+3. Consideration: Lily's promise to buy Ethan a high-end computer as a token of appreciation for his work.
+4. Promissory Estoppel: Ethan's reliance on Lily's promise and the sale of his old computer in anticipation of receiving the new computer.
+5. Breach of Contract: Lily's failure to fulfill her promise of buying the high-end computer for Ethan, causing him financial loss and inconvenience.
+
+Selected legal concepts for the given scenario:
+
+['Offer', 'Acceptance', 'Consideration', 'Promissory Estoppel', 'Breach of Contract']"
+33,"['offer', 'acceptance', 'notification of revocation']","['invitation to treat', 'offer', 'acceptance', 'postal acceptance', 'revocation of offer']","[acceptance, acceptance prescribed means, acceptance, proposal conditions, acceptance revocation, acceptance, communication of completion, acceptance, postal acceptance, contracts act 1950 s 42, proposal, communication of knowledge of proposee required, revocation of offer]"
+34,"['intention to create legal relation', 'capacity to enter into a contract']","['intention to create legal relations', 'capacity minors adults contracting with', 'consideration', 'promise', 'proposal', 'offer', 'acceptance', 'performance of acceptance', 'counter offer', 'revocation of offer', 'communication of acceptance', 'communication of revocation']","[capacity, intention to create legal relations, consideration, promissory estoppel, offer, acceptance, revocation of offer]"
+35,"['offer', 'acceptance', 'invitation to treat', 'notification of revocation', 'valid and binding contract']","['invitation to treat', 'counter offer', 'communication of offer and acceptance', 'revocation of offer', 'acceptance by conduct', 'breach of agreement']","Based on the given scenario in Malaysia, the following legal concepts are relevant:
+
+1. Offer
+2. Invitation to treat
+3. Counter offer
+4. Acceptance
+5. Communication of acceptance
+6. Revocation of offer
+7. Consideration
+8. Capacity (mental capacity)
+9. Intention to create legal relations
+10. Breach of agreement
+
+Selected Legal Concepts: ['Offer', 'Invitation to treat', 'Counter offer', 'Acceptance', 'Communication of acceptance', 'Revocation of offer', 'Consideration', 'Capacity (mental capacity)', 'Intention to create legal relations', 'Breach of agreement']"
+36,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'valid and binding contract']","['invitation to treat', 'tenders', 'proposal', 'offer', 'acceptance', 'communication of acceptance', 'communication of revocation', 'revocation of offer', 'counter offer', 'fulfilment of condition', 'notice of revocation', 'contracts act 1950 s 2a', 'contracts act 1950 s 2b', 'intention to create legal relations', 'capacity', 'minor capacity', 'oral contracts', 'partly oral and partly written contracts', 'communication of a proposal', 'consideration', 'past consideration', 'promissory estoppel', 'sufficiency of consideration', 'performance of existing duty', 'value of consideration', 'limitations of promissory estoppel', 'ignorant of offer', 'refusal to pay', 'reply to the advertisement', 'options', 'third party offeror', 'third party offeree', 'low kar yit v mohamed isa', 'acceptance by conduct']","The legal concepts that are relevant to the given scenario in Malaysia are:
+
+- Invitation to treat or proposal
+- Tenders
+- Offer
+- Acceptance
+- Communication of acceptance
+- Revocation of offer
+- Counter offers
+- Contracts Act 1950
+- Performance of acceptance
+- Oral contracts
+- Intention to create legal relations
+- Capacity (minors)
+- Notice of revocation
+
+Selected legal concepts:
+
+['invitation to treat', 'tenders', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer', 'counter offers', 'Contracts Act 1950', 'performance of acceptance', 'oral contracts', 'intention to create legal relations', 'capacity (minors)', 'notice of revocation']"
+37,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'valid and binding contract']","['advertisement', 'offer', 'acceptance', 'revocation of offer', 'communication of acceptance', 'communication of revocation', 'invitation to treat', 'counter offer', 'breach of contract']","Based on the given scenario, the useful legal concepts that match with the situation are:
+
+1. Offer
+2. Acceptance
+3. Communication of Acceptance
+4. Revocation of Offer
+5. Counter Offer
+6. Breach of Contract
+7. Intention to Create Legal Relations
+8. Advertisement
+9. Invitation to Treat
+10. Capacity (Minor)
+11. Promissory Estoppel
+12. Consideration (Past consideration)
+13. Oral Contract
+14. Written Contract
+
+Selected Legal Concepts:
+['Offer', 'Acceptance', 'Communication of Acceptance', 'Revocation of Offer', 'Counter Offer', 'Breach of Contract', 'Intention to Create Legal Relations', 'Advertisement', 'Invitation to Treat', 'Capacity (Minor)', 'Promissory Estoppel', 'Consideration (Past consideration)', 'Oral Contract', 'Written Contract']"
+38,"['offer', 'acceptance', 'consideration', 'agreement', 'contract']","['consideration', 'oral contract', 'written contract', 'offer', 'acceptance', 'performance of contractual duties', 'intention to create legal relations', 'valid and binding contract']","- Acceptance by conduct
+- Consideration
+- Intention to create legal relations
+- Oral contract
+- Performance of existing duty
+- Promissory estoppel
+- Proposal
+- Revocation of offer
+
+Legal concepts:
+['acceptance by conduct', 'consideration', 'intention to create legal relations', 'oral contract', 'performance of existing duty', 'promissory estoppel', 'proposal', 'revocation of offer']"
+39,"['offer', 'acceptance', 'consideration', 'contract']","['acceptance by conduct', 'communication of acceptance', 'acceptance', 'proposal conditions', 'consideration sufficiency', 'performance of existing duty', 'intention to create legal relations', 'revocation of offer']","- Acceptance by conduct
+- Communication of acceptance
+- Consideration
+- Intention to create legal relations
+- Offer
+- Promissory estoppel
+- Revocation of offer"
+40,"['invitation to treat', 'offer', 'acceptance', 'consideration', 'contract']","['invitation to treat', 'proposal', 'acceptance', 'consideration', 'past consideration', 'promissory estoppel', 'intention to create legal relations', 'offer', 'counter offer', 'communication of acceptance', 'communication of revocation']","The legal concepts that are relevant to the given scenario in Malaysia include:
+
+1. Invitation to treat
+2. Communication of a proposal
+3. Communication of acceptance
+4. Consideration
+5. Promissory estoppel
+6. Past consideration
+7. Intention to create legal relations
+
+Python List:
+['invitation to treat', 'communication of a proposal', 'communication of acceptance', 'consideration', 'promissory estoppel', 'past consideration', 'intention to create legal relations']"
+41,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'consideration', 'valid and binding contract']","['invitation to treat', 'offer', 'acceptance', 'consideration', 'past consideration', 'promissory estoppel', 'revocation of offer', 'unenforceable contract']","[acceptance, acceptance by conduct, acceptance prescribed means, acceptance proposal conditions, acceptance revocation, acceptance, absolute and unqualified case example, acceptance, communication of completion, acceptance, contracts act 1950 s 2b, acceptance, postal acceptance, contracts act 1950 s 42, acceptance, postal acceptance, limitation of rule, acceptance, proposal conditions, acceptance, rules redundancy of prescribed, acceptance method, adult contractor, advertisement, advertisements, invitation to treat, advertisement, scase applying principles, age of minor contractor, agreement, agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity, auctions, invitation to treat or proposal, australia promissory estoppel, 1980s arrival and early use, breach of agreement, capacity minors adults contracting with, capacity, minors, exceptions to inability to contract, capacity, unsound mind sound, communication of a proposal, communication of acceptance, communication of an acceptance is completed, communication of revocation, condition, conditions precedent, proposal revocation by unfulfilled, case examples, consideration, consideration act abstinence or promise promise, consideration executory case examples, consideration rules, past consideration, common law, consideration rules, past consideration, malaysia, consideration rules, sufficiency requirement see consideration sufficiency, consideration rules, terms see terms of contract, consideration see also promissory estoppel basic element of contract, consideration see also promissory estoppel, executed, executory, consideration sufficiency natural love and affection good consideration in Malaysia, consideration sufficiency part payment of debt Malaysia in contracts act 1950, consideration sufficiency for, bearance to sueabstinence, consideration sufficiency, inadequate consideration, immaterial, consideration sufficiency, performance of existing duty, contractual duty to promisor, consideration sufficiency, performance of existing duty, existing contractual duty to third party, consideration sufficiency, value of consideration, inadequacy immaterial, contractor, contracts oral contracts, contracts see also agreements acceptance subject to contract, contracts see also agreements, failure, counter offer, counter offers, modification of initial proposal by proposee, counter offers, negotiations, reply to the offer, fulfilment of condition, husband and wife, ignorant of offer, intention to create legal relations, intention to create legal relations family members agreement, intention to create legal relationship family members agreement between social and domestic agreements, intention to create legal relationship social and domestic agreement, intention to create legal relationship uncertainty as contrary evidence, intention to create legal relationship, businesses, intention"
+42,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['offer', 'acceptance', 'communication of acceptance', 'terms of the scholarship', 'consideration', 'revocation of offer', 'breach of contract']","- Acceptance
+- Communication of acceptance
+- Proposal
+- Offer
+- Revocation of offer
+- Consideration
+- Intention to create legal relations
+- Capacity (minor)
+- Oral contract
+- Promissory estoppel
+- Termination of contract
+- Breach of contract
+- Legal advice"
+43,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'contract', 'breach']","['invitation to treat', 'offer', 'acceptance', 'communication of acceptance', 'counter offer', 'revocation of offer', 'breach of agreement']","Here are the legal concepts that are relevant to the given scenario:
+
+1. Acceptance by conduct
+2. Acceptance, communication of completion
+3. Acceptance, proposal conditions
+4. Agreement, agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity
+5. Capacity, minor capacity
+6. Communication of a proposal
+7. Communication of acceptance
+8. Consideration, past consideration
+9. Intention to create legal relations
+10. Offer
+11. Revocation of offer
+
+Selected legal concepts: [acceptance by conduct, acceptance, communication of completion, acceptance, proposal conditions, agreement, agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity, capacity, minor capacity, communication of a proposal, communication of acceptance, consideration, past consideration, intention to create legal relations, offer, revocation of offer]"
+44,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['advertisement', 'invitation to treat', 'offer', 'revocation of offer', 'communication of offer', 'acceptance by conduct', 'consideration', 'intention to create legal relations', 'notice of revocation', 'postal acceptance']","[advertisement, invitation to treat, offer, acceptance, communication of acceptance, revocation of offer, notice of revocation, contract]"
+45,"['offer', 'acceptance', 'reliance', 'breach of promise']","['offer', 'promise', 'acceptance', 'consideration', 'reliance', 'breach of promise']","Based on the given scenario, the following legal concepts are relevant:
+
+- Acceptance by conduct
+- Advertisement
+- Age of minor contractor
+- Agreement
+- Breach of agreement
+- Capacity minors adults contracting with
+- Communication of a proposal
+- Consideration
+- Counter offer
+- Fulfillment of condition
+- Ignorant of offer
+- Intention to create legal relations
+- Knowledge of proposee required
+- Offer
+- Oral contracts
+- Performance of acceptance
+- Promise
+- Promissory estoppel
+- Proposal
+- Revocation of offer
+
+Selected legal concepts: ['Acceptance by conduct', 'Advertisement', 'Age of minor contractor', 'Agreement', 'Breach of agreement', 'Capacity minors adults contracting with', 'Communication of a proposal', 'Consideration', 'Counter offer', 'Fulfillment of condition', 'Ignorant of offer', 'Intention to create legal relations', 'Knowledge of proposee required', 'Offer', 'Oral contracts', 'Performance of acceptance', 'Promise', 'Promissory estoppel', 'Proposal', 'Revocation of offer']"
+46,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'valid and binding contract']","['promise', 'consideration', 'enforceability', 'validity', 'binding contract', 'informal agreement', 'reliance', 'nature of the relationship', 'context', 'clarity', 'viability', 'legal professional', 'circumstances']","['promise', 'consideration', 'enforceability', 'informal agreement', 'reliance', 'valid and binding contract']"
+47,"['offer', 'acceptance', 'consideration', 'promissory estoppel']","['promise', 'consideration', 'binding agreement', 'enforceability', 'valid contract', 'context', 'reliance']","Based on the given scenario, the following legal concepts are relevant:
+
+- Agreement
+- Consideration
+- Intention to create legal relations
+- Promissory estoppel
+- Offer
+- Acceptance
+- Communication of acceptance
+- Revocation of offer
+
+Python list of selected legal concepts:
+
+['agreement', 'consideration', 'intention to create legal relations', 'promissory estoppel', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer']"
+48,"['offer', 'acceptance', 'notification of revocation']","['promise', 'consideration', 'promissory estoppel', 'informal agreement', 'enforceability', 'clarity and certainty', 'informal setting', 'legally binding agreement', 'business relationship', 'reliance']","Based on the given scenario, the legal concepts that are relevant are:
+
+1. Agreement
+2. Offer
+3. Promise
+4. Acceptance
+5. Consideration
+6. Intention to create legal relations
+7. Promissory estoppel
+8. Performance of acceptance
+9. Past consideration
+10. Oral contracts
+11. Communication of proposal
+12. Communication of acceptance
+13. Communication of revocation
+14. Counter offer
+15. Revocation of offer
+
+Python list of selected legal concepts:
+['agreement', 'offer', 'promise', 'acceptance', 'consideration', 'intention to create legal relations', 'promissory estoppel', 'performance of acceptance', 'past consideration', 'oral contracts', 'communication of proposal', 'communication of acceptance', 'communication of revocation', 'counter offer', 'revocation of offer']"
+49,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation']","['proposal', 'communication of proposal', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer']","Based on the given scenario, the following legal concepts may be relevant:
+
+1. Acceptance by conduct
+2. Communication of acceptance
+3. Communication of revocation
+4. Proposal revocation by unfulfilled condition
+5. Postal acceptance
+6. Contracts Act 1950
+7. Invitation to treat
+8. Capacity of parties
+9. Intention to create legal relations
+10. Offer and acceptance
+
+Python list of selected legal concepts:
+['acceptance by conduct', 'communication of acceptance', 'communication of revocation', 'proposal revocation by unfulfilled condition', 'postal acceptance', 'Contracts Act 1950', 'invitation to treat', 'capacity of parties', 'intention to create legal relations', 'offer and acceptance']"
+50,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'valid contract']","['advertisement', 'invitation to treat', 'offer', 'acceptance', 'communication of acceptance', 'revocation of offer', 'acceptance by conduct', 'consideration', 'intention to create legal relations']","['advertisement', 'invitation to treat', 'offer', 'acceptance', 'communication of acceptance', 'consideration', 'revocation of offer', 'refusal to pay']"
+51,"['invitation to treat', 'offer', 'acceptance', 'notification of revocation', 'breach of contract']","['offer', 'acceptance', 'revocation of offer', 'counter offer', 'communication of offer and acceptance', 'breach of contract']","- Offer
+- Acceptance
+- Revocation of offer
+- Breach of contract
+- Promise
+- Consideration
+- Communication of proposal
+- Communication of acceptance
+- Counter offer
+- Lapse of time
+- Third party offeror
+- Third party offeree
+- Contracts Act 1950 (relevant legislation in Malaysia)"
+52,"['transfer of property', 'will', 'gift']","['transfer of property', 'wills and testaments', 'automatic entitlement', 'gift', 'close relationship', 'intention to transfer', 'written document', 'shares allocation', 'chronic disease']","Based on the given scenario, the relevant legal concepts are:
+
+1. Capacity - Whether X, the person suffering from a chronic disease, has the legal capacity to transfer her properties to her son and close friend.
+2. Intention to Create Legal Relations - Whether X had the intention to create a legal relationship with her son and close friend regarding the transfer of properties.
+3. Transfer of Property - The process and legal requirements for transferring the shares and the car to the intended recipients.
+4. Wills and Succession - Whether X's intentions regarding the transfer of properties align with the requirements of wills and succession laws.
+
+Selected legal concepts:
+[capacity, intention to create legal relations, transfer of property, wills and succession]"
+53,"['offer', 'acceptance', 'consideration', 'invitation to treat', 'notification of revocation', 'specific performance']","['offer', 'acceptance', 'consideration', 'counter offer', 'oral contract', 'promissory estoppel', 'revocation of offer', 'specific performance']","Based on the given scenario, the following legal concepts are applicable:
+
+1. Offer: Fred offering to sell the house to Steve at a discounted price.
+2. Acceptance: Steve accepting Fred's offer by agreeing to clean the house.
+3. Consideration: Steve agreeing to clean the house in exchange for the discounted price.
+4. Counter offer: Fred changing his mind and refusing to sell the house unless Steve pays the original price.
+5. Promissory estoppel: Steve relying on Fred's promise of the discounted price and cleaning the house.
+6. Oral contract: The agreement between Steve and Jane for the purchase of furniture.
+7. Performance of existing duty: Steve cleaning the house as part of his agreement with Fred.
+8. Revocation of offer: Fred changing his mind and refusing to sell the house at the discounted price.
+9. Specific performance: Steve suing for the specific performance of the agreement.
+
+Selected legal concepts:
+['Offer', 'Acceptance', 'Consideration', 'Counter offer', 'Promissory estoppel', 'Oral contract', 'Performance of existing duty', 'Revocation of offer', 'Specific performance']"

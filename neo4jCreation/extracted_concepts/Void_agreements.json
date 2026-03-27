@@ -1,0 +1,121 @@
+{
+  "name": "Void Agreements",
+  "relatedCases": [],
+  "relatedSections": [
+    {
+      "section_id": "25",
+      "title": "Agreements void if considerations and objects unlawful in part",
+      "content": "If any part of a single consideration for one or more objects, or any one or any part of any one of several considerations for a single object, is unlawful, the agreement is void."
+    },
+    {
+      "section_id": "26",
+      "title": "Agreement without consideration, void, unless—",
+      "content": "An agreement made without consideration is void, unless—"
+    },
+    {
+      "section_id": "26a",
+      "title": "it is in writing and registered",
+      "content": "it is expressed in writing and registered under the law (if any) for the time being in force for the registration of such documents, and is made on account of natural love and affection between parties standing in a near relation to each other;"
+    },
+    {
+      "section_id": "26b",
+      "title": "or is a promise to compensate for something done",
+      "content": "it is a promise to compensate, wholly or in part, a person who has already voluntarily done something for the promisor, or something which the promisor was legally compellable to do; or"
+    },
+    {
+      "section_id": "26c",
+      "title": "or is a promise to pay a debt barred by limitation law",
+      "content": "it is a promise, made in writing and signed by the person to be charged therewith, or by his agent generally or specially authorized in that behalf, to pay wholly or in part a debt of which the creditor might have enforced payment but for the law for the limitation of suits."
+    },
+    {
+      "section_id": "26Explanation ",
+      "title": "Agreement without consideration, void, unless—",
+      "content": "Nothing in this section shall affect the validity, as between the donor and donee, of any gift actually made."
+    },
+    {
+      "section_id": "26Explanation",
+      "title": "Agreement without consideration, void, unless—",
+      "content": "An agreement to which the consent of the promisor is freely given is not void merely because the consideration is inadequate; but the inadequacy of the consideration may be taken into account by the court in determining the question whether the consent of the promisor was freely given."
+    },
+    {
+      "section_id": "27",
+      "title": "Agreement in restraint of marriage void",
+      "content": "Every agreement in restraint of the marriage of any person, other than a minor during his or her minority, is void."
+    },
+    {
+      "section_id": "28",
+      "title": "Agreement in restraint of trade void",
+      "content": "Every agreement by which anyone is restrained from exercising a lawful profession, trade, or business of any kind, is to that extent void."
+    },
+    {
+      "section_id": "28Exception.1",
+      "title": "Saving of agreement not to carry on business of which goodwill is sold",
+      "content": "One who sells the goodwill of a business may agree with the buyer to refrain carrying on a similar business, within specified local limits, so long as the buyer, or any person deriving title to the goodwill from him, carries on a like business therein:\nProvided that such limits appear to the court reasonable, regard being had to the nature of the business."
+    },
+    {
+      "section_id": "28Exception.2",
+      "title": "of agreement between partners prior to dissolution",
+      "content": "Partners may, upon or in anticipation of a dissolution of the partnership, agree that some or all of them will not carry on a business similar to that of the partnership within such local limits as are referred to in exception 1."
+    },
+    {
+      "section_id": "28Exception.3 ",
+      "title": "or during continuance of partnership",
+      "content": "Partners may agree that some one or all of them will not carry on any business, other than that of the partnership, during the continuance of the partnership."
+    },
+    {
+      "section_id": "29",
+      "title": "Agreements in restraint of legal proceedings void",
+      "content": "Every agreement, by which any party thereto is restricted absolutely from enforcing his rights under or in respect of any contract, by the usual legal proceedings in the ordinary tribunals, or which limits the time within which he may thus enforce his rights, is void to that extent."
+    },
+    {
+      "section_id": "29Exception .1",
+      "title": "Saving of contract to refer to arbitration dispute that may arise",
+      "content": "This section shall not render illegal a contract by which two or more persons agree that any dispute which may arise between them in respect of any subject or class of subjects shall be referred to arbitration, and that only the amount awarded in the arbitration shall be recoverable in respect of the dispute so referred."
+    },
+    {
+      "section_id": "29Exception .2",
+      "title": "Saving of contract to refer questions that have already arisen",
+      "content": "Nor shall this section render illegal any contract in writing, by which two or more persons agree to refer to arbitration any question between them which has already arisen, or affect any law as to references to arbitration."
+    },
+    {
+      "section_id": "29Exception.3 ",
+      "title": "Saving of contract to refer questions that have already arisen",
+      "content": "Nor shall this section render illegal any contract in writing between the Government and any person with respect to an award of a scholarship by the Government wherein it is provided that the discretion exercised by the Government under that contract shall be final and conclusive and shall not be questioned by any court."
+    },
+    {
+      "section_id": "29Exception .3",
+      "title": "Saving of contract to refer questions that have already arisen",
+      "content": "In this exception, the expression “scholarship” includes any bursary to be awarded or tuition or examination fees to be defrayed by the Government and the expression “Government” includes the Government of a State."
+    },
+    {
+      "section_id": "30",
+      "title": "Agreements void for uncertainty",
+      "content": "Agreements, the meaning of which is not certain, or capable of being made certain, are void."
+    },
+    {
+      "section_id": "31.1",
+      "title": "Agreements by way of wager void",
+      "content": "Agreements by way of wager are void; and no suit shall be brought for recovering anything alleged to be won on any wager, or entrusted to any person to abide the result of any game or other uncertain event on which any wager is made."
+    },
+    {
+      "section_id": "31.2",
+      "title": "Exception in favour of certain prizes for horse racing",
+      "content": "This section shall not be deemed to render unlawful a subscription or contribution, or agreement to subscribe or contribute, made or entered into for or toward any plate, prize, or sum of money, of the value or amount of five hundred ringgit or upwards, to be awarded to the winner or winners of any horse race."
+    },
+    {
+      "section_id": "31.3",
+      "title": "Exception in favour of certain prizes for horse racing",
+      "content": "Nothing in this section shall be deemed to legalise any transaction connected with horse racing forbidden by any written law."
+    },
+    {
+      "section_id": "2",
+      "title": "Interpretation",
+      "content": "In this Act the following words and expressions are used in the following senses, unless a contrary intention appears from the context:"
+    },
+    {
+      "section_id": "24",
+      "title": "What considerations and objects are lawful, and what not",
+      "content": "The consideration or object of an agreement is lawful, unless—"
+    }
+  ]
+}

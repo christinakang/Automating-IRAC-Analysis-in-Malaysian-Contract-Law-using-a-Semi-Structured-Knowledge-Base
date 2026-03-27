@@ -1,0 +1,17 @@
+﻿,FC15,FC16,FC20,FC24,FC25,FC28,FC34,FC45,FC48,FC6
+gpt1.1,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish
+gpt1.2,fail,fail,Distinguish,fail,Distinguish,fail,Distinguish,fail,fail,fail
+gpt2.1,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,high distinguish,high distinguish,Distinguish,high distinguish,high distinguish
+gpt2.2,fail,fail,Distinguish,fail,Distinguish,fail,high distinguish,fail,fail,fail
+gpt3.1,high distinguish,Distinguish,Distinguish,Distinguish,Distinguish,high distinguish,Distinguish,Distinguish,high distinguish,high distinguish
+gpt3.2,fail,fail,Distinguish,fail,Distinguish,fail,Distinguish,fail,fail,fail
+gpt4.1,Distinguish,Distinguish,high distinguish,Distinguish,Distinguish,high distinguish,Distinguish,Distinguish,high distinguish,high distinguish
+gpt4.2,fail,fail,high distinguish,fail,Distinguish,fail,Distinguish,fail,fail,fail
+gpt 5.1,high distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,high distinguish,high distinguish,high distinguish
+gpt 5.2,fail,fail,Distinguish,fail,Distinguish,fail,Distinguish,fail,fail,fail
+gemini1.1,Distinguish,Distinguish,Distinguish,high distinguish,Distinguish,Distinguish,Distinguish,high distinguish,high distinguish,Distinguish
+gemini1.2,fail,fail,Distinguish,fail,Distinguish,fail,Distinguish,fail,fail,fail
+gemini2.1,high distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,high distinguish,high distinguish,Distinguish
+gemini2.2,fail,fail,Distinguish,fail,Distinguish,fail,Distinguish,Distinguish,high distinguish,Distinguish
+gemini3.1,Distinguish,Distinguish,Distinguish,high distinguish,Distinguish,high distinguish,Distinguish,fail,fail,fail
+gemini3.2,fail,fail,Distinguish,fail,Distinguish,fail,high distinguish,Distinguish,high distinguish,Distinguish

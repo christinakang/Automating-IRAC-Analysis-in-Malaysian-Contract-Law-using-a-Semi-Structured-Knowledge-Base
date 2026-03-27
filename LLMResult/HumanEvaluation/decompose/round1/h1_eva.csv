@@ -1,0 +1,17 @@
+﻿model,FC15,FC16,FC20,FC24,FC25,FC28,FC34,FC45,FC48,FC6
+gpt1.1,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail,Pass
+gpt1.2,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass
+gpt2.1,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail,Pass,Pass
+gpt2.2,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail,Pass,Pass
+gpt3.1,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail
+gpt3.2,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail
+gpt4.1,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail,Pass
+gpt4.2,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Fail,Pass
+gemini1.1,Fail,Fail,Pass,Fail,Pass,Pass,Fail,Pass,Fail,Pass
+gemini1.2,Fail,Fail,Pass,Fail,Pass,Pass,Fail,Pass,Fail,Pass
+gemini2.1,Fail,Fail,Pass,Pass,Pass,Pass,Fail,Pass,Fail,Pass
+gemini2.2,Fail,Fail,Pass,Pass,Pass,Pass,Fail,Pass,Fail,Pass
+gemini3.1,Pass,Pass,Fail,Pass,Fail,Fail,Fail,Fail,Fail,Fail
+gemini3.2,Pass,Pass,Fail,Pass,Fail,Fail,Fail,Fail,Fail,Fail
+gemini4.1,Fail,Pass,Pass,Pass,Pass,Fail,Fail,Pass,Pass,Pass
+gemini4.2,Fail,Pass,Pass,Pass,Pass,Fail,Fail,Pass,Pass,Pass

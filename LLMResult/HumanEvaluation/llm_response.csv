@@ -1,0 +1,17 @@
+﻿,FC15,FC16,FC20,FC24,FC25,FC28,FC34,FC45,FC48,FC6
+gpt1.1,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass
+gpt1.2,Pass,Fail,Pass,Fail,Pass,Pass,Pass,Pass,Pass,Pass
+gpt2.1,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass,Pass
+gpt2.2,Pass,Pass,Fail,Fail,Pass,Pass,Pass,Fail,Pass,Pass
+gpt3.1,Pass,Pass,Pass,Pass,Pass,Fail,Pass,Pass,Pass,Pass
+gpt3.2,Fail,Pass,Pass,Fail,Pass,Fail,Pass,Pass,Fail,Fail
+gpt4.1,Pass,Pass,Pass,Pass,Pass,Fail,Fail,Fail,Pass,Fail
+gpt4.2,Pass,Pass,Fail,Fail,Pass,Fail,Fail,Fail,Pass,Fail
+gemini1.1,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Pass
+gemini1.2,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail
+gemini2.1,Fail,Fail,Pass,Fail,Fail,Pass,Pass,Pass,Fail,Pass
+gemini2.2,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Pass
+gemini3.1,Pass,Pass,Fail,Pass,Pass,Fail,Pass,Pass,Pass,Fail
+gemini3.2,Fail,Fail,Fail,Fail,Fail,Fail,Fail,Pass,Pass,Fail
+gemini4.1,Pass,Pass,Pass,Pass,Fail,Fail,Fail,Fail,Fail,Pass
+gemini4.2,Pass,Pass,Pass,Fail,Fail,Fail,Fail,Fail,Fail,Fail

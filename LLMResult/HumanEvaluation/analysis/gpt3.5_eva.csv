@@ -1,0 +1,17 @@
+﻿,FC15,FC16,FC20,FC24,FC25,FC28,FC34,FC45,FC48,FC6
+gpt1.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,Distinguish.,high Distinguish
+gpt1.2_prompt_result,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Fail,Distinguish,Distinguish,Distinguish,Distinguish
+gpt2.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,Distinguish,high Distinguish,high Distinguish,high Distinguish,Distinguish
+gpt2.2_prompt_result,Distinguish,Distinguish.,high Distinguish,high Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish
+gpt3.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish
+gpt3.2_prompt_result,Distinguish,Distinguish,Distinguish,high Distinguish,high Distinguish,Distinguish,Distinguish,high Distinguish,Distinguish,Distinguish
+gpt4.1_prompt_result,high Distinguish,high Distinguish,Distinguish,high Distinguish,Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish
+gpt4.2_prompt_result,Distinguish,Distinguish,Distinguish,Distinguish,high Distinguish,Fail,Distinguish,Fail,high Distinguish,Fail
+gemini2.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish
+gemini2.2_prompt_result,Distinguish,Distinguish,high Distinguish,Distinguish,Fail,high Distinguish,Distinguish,Distinguish,Distinguish,Distinguish
+gemini3.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish
+gemini3.2_prompt_result,Fail,Distinguish,Distinguish,high Distinguish,Distinguish,high Distinguish,Distinguish,Fail,high Distinguish,Distinguish
+gemini4.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish
+gemini4.2_prompt_result,Distinguish,Distinguish,Distinguish,Distinguish,Distinguish.,Fail,Distinguish,high Distinguish,high Distinguish,high Distinguish
+gemini5.1_prompt_result,high Distinguish,high Distinguish,high Distinguish,Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,high Distinguish,Distinguish
+gemini5.2_prompt_result,Distinguish,Distinguish,high Distinguish,Distinguish,Distinguish,Distinguish,Distinguish,Fail,Distinguish,Distinguish

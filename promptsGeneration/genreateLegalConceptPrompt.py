@@ -1,0 +1,56 @@
+def genereate_legalConcpet(scenario,mainquestion):
+    instruction = '''You are a legal professional, based on the example of legal concept identification, please identify the legal concepts from the given scenario in Malaysia. Examples of legal concepts include: invitation to treat,  offer, acceptance, notification of revocation} In your response, please list all relevant legal concepts in a Python list. \n'''
+    mainquestion = f'''Main questions: {{{mainquestion}}}\n'''
+    prompt = instruction + "Scenario :{" + scenario + "}" + mainquestion + " Response:"
+    return prompt
+
+# Genereate prompt for exp1 :  scenario + main question
+i = 0
+legalConcept_prompts_exp1 = []
+
+while i < len(scenario):
+    #print(scenario[i])
+    #print(mainquestion[i])
+    tmp_prompt = genereate_legalConcpet(scenario[i],mainquestion[i])
+    legalConcept_prompts_exp1.append(tmp_prompt)
+    i +=1
+
+
+
+# genereate prompt for legal concepts exp 2: scenario + main question + select from designed list
+def genereate_legalConcpet2(scenario,mainquestion):
+    instruction = ''' Instruction: {You are a legal professional, based on the example of legal concept identification, please identify the legal concepts from the given scenario in Malaysia. Please selected from the given legal concept list:
+     \n [acceptance,acceptance by conduct,acceptance prescribed means,acceptance proposal conditions,acceptance revocation,acceptance,absolute and unqualifiedcase example,acceptance,communication of completion,acceptance,contracts act 1950 s 2b,acceptance,postal acceptance,contracts act 1950 s 42,acceptance,postal acceptance,limitation of rule,acceptance,proposal conditions,acceptance,rules redundancy of prescribed, acceptance method,adult contractor,advertisement,advertisements ,invitation to treat,advertisement,scase applying principles,age of minor contractor,agreement,agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity,auctions,invitation to treat or proposal,australia promissory estoppel, 1980s arrival and early use,breach of agreement,capacity minors adults contracting with,capacity,minors, exceptions to inability to contract,capacity,unsound mindsound ,communication of a proposal,communication of acceptance,communication of an acceptance is completed,communication of revocation,condition,conditions precedent,proposal revocation by unfulfilled,case examples,consideration,consideration act abstinence or promise promise,consideration executory case examples,consideration rules,past consideration,common law,consideration rules, past consideration,malaysia,consideration rules,sufficiency requirement see consideration sufficiency,consideration rules,terms see terms of contract,consideration see also promissory estoppelbasic element of contract,consideration see also promissory estoppel,executed,executory,consideration sufficiency natural love and affection good consideration in malaysia,consideration sufficiency part payment of debt malaysia in contracts act 1950,consideration sufficiency for, bearance to sueabstinence,consideration sufficiency,inadequate consideration, immaterial,consideration sufficiency,performance of existing duty,contractual duty to promisor,consideration sufficiency,performance of existing duty,existing contractual duty to third party,consideration sufficiency,value of consideration,inadequacy immaterial,contractor,contracts oral contracts,contracts see also agreementsacceptance subject to contract,contracts see also agreements,failure,counter offer,counter offers,modification of initial proposal by proposee,counter offers,negotiations,reply to the offer,fulfilment of condition,husband and wife,ignorant of offer,intention to create legal relations,intention to create legal relations family members agreement ,intention to create legal relationship family members agreement between social and domestic agreements,intention to create legal relationship social and domestic agreement,intention to create legal relationship uncertainty as contrary evidence,intention to create legal relationship,businesses,intention to create legal relationshipclosely proximate relationship,invitation to treat,invitation to treatcommon categories,tenders,love and affection,minor,minor capacity,minor contractors ambition,no knowledge of the revocation,notice of revocation,notice proposal revocation,offer,offeree,offeror,options,low kar yit v mohamed isa,oral contract partly oral and partly written contracts,oral contracts making contracts orally,past consideration  the token of gratitude was offered after mia particpated in the exhibition,past consideration voluntary act of promisee,performance of acceptance,promise,promissory estoppel see also consideration,high trees case,promissory estoppel see also consideration,limitationsrepresentation or promise,proposal knowledge requirement,proposal offer,proposal revocation lapse of time,proposal,communication of knowledge of proposee required,proposal,contracts act 1950 s 2a,proposal,counter offers,negotiations,proposal,expression,proposal,offer and accptance,proposal,statement to be expression,proposal,illingness to contract,refusal to pay,eply to the advertisement,reply to the offer,requirement,revocation of offer,second offeree,tenders response to as proposal,the time of collection,third party offeree,third party offeror]'''
+    mainquestion = f'''Main questions: {{{mainquestion}}}\n'''
+    instruction2 = ''' I don't want the full analysis. I just want the list of legal concept.Please generate the response in a python list.'''
+    prompt = instruction + "scenario :{" + scenario + "}" + mainquestion + instruction2+ " Response:"
+    return prompt
+
+i = 0
+legalconept_prompts_exp2 =[]
+while i < len(scenario):
+    tmp_prompt = genereate_legalConcpet2(scenario[i], mainquestion[i])
+    #print(tmp_prompt)
+    legalconept_prompts_exp2.append(tmp_prompt)
+    i +=1
+
+
+
+# genereate prompt for legal concepts #exp 3: scenario + main question + select from designed list + self check
+
+def genereate_legalConcpet3(scenario,mainquestion):
+    instruction = ''' You are a legal professional, based on the example of legal concept identification, please identify the legal concepts from the given scenario in Malaysia.  Please select from the following concept list:
+         \n [acceptance,acceptance by conduct,acceptance prescribed means,acceptance proposal conditions,acceptance revocation,acceptance,absolute and unqualifiedcase example,acceptance,communication of completion,acceptance,contracts act 1950 s 2b,acceptance,postal acceptance,contracts act 1950 s 42,acceptance,postal acceptance,limitation of rule,acceptance,proposal conditions,acceptance,rules redundancy of prescribed, acceptance method,adult contractor,advertisement,advertisements ,invitation to treat,advertisement,scase applying principles,age of minor contractor,agreement,agreement reduced into writing the writing alone can be looked at as containing the terms of the contract and has legal validity,auctions,invitation to treat or proposal,australia promissory estoppel, 1980s arrival and early use,breach of agreementl,capacity minors adults contracting with,capacity,minors, exceptions to inability to contract,capacity,unsound mindsound ,communication of a proposal,communication of acceptance,communication of an acceptance is completed,communication of revocation,condition,conditions precedent,proposal revocation by unfulfilled,case examples,consideration,consideration act abstinence or promise promise,consideration executory case examples,consideration rules,past consideration,common law,consideration rules, past consideration,malaysia,consideration rules,sufficiency requirement see consideration sufficiency,consideration rules,terms see terms of contract,consideration see also promissory estoppelbasic element of contract,consideration see also promissory estoppel,executed,executory,consideration sufficiency natural love and affection good consideration in malaysia,consideration sufficiency part payment of debt malaysia in contracts act 1950,consideration sufficiency for, bearance to sueabstinence,consideration sufficiency,inadequate consideration, immaterial,consideration sufficiency,performance of existing duty,contractual duty to promisor,consideration sufficiency,performance of existing duty,existing contractual duty to third party,consideration sufficiency,value of consideration,inadequacy immaterial,contractor,contracts oral contracts,contracts see also agreementsacceptance subject to contract,contracts see also agreements,failure,counter offer,counter offers,modification of initial proposal by proposee,counter offers,negotiations,reply to the offer,fulfilment of condition,husband and wife,ignorant of offer,intention to create legal relations,intention to create legal relations family members agreement ,intention to create legal relationship family members agreement between social and domestic agreements,intention to create legal relationship social and domestic agreement,intention to create legal relationship uncertainty as contrary evidence,intention to create legal relationship,businesses,intention to create legal relationshipclosely proximate relationship,invitation to treat,invitation to treatcommon categories,tenders,love and affection,minor,minor capacity,minor contractors ambition,no knowledge of the revocation,notice of revocation,notice proposal revocation,offer,offeree,offeror,options,low kar yit v mohamed isa,oral contract partly oral and partly written contracts,oral contracts making contracts orally,past consideration  the token of gratitude was offered after mia particpated in the exhibition,past consideration voluntary act of promisee,performance of acceptance,promise,promissory estoppel see also consideration,high trees case,promissory estoppel see also consideration,limitationsrepresentation or promise,proposal knowledge requirement,proposal offer,proposal revocation lapse of time,proposal,communication of knowledge of proposee required,proposal,contracts act 1950 s 2a,proposal,counter offers,negotiations,proposal,expression,proposal,offer and accptance,proposal,statement to be expression,proposal,illingness to contract,refusal to pay,eply to the advertisement,reply to the offer,requirement,revocation of offer,second offeree,tenders response to as proposal,the time of collection,third party offeree,third party offeror]'''
+    mainquestion = f'''\nMain questions: {{{mainquestion}}}\n'''
+    instruction2_2 = '''\nBased on the list of legal concepts identify those useful legal concepts which match with the given scenario. and use the python list for the selected legal concepts.\n'''
+    prompt = instruction + "scneario :{" + scenario + "}" + mainquestion + instruction2_2+ " Response:"
+    return prompt
+
+
+i = 0
+legalconept_prompts_exp3 =[]
+while i < len(scenario):
+    tmp_prompt = genereate_legalConcpet3(scenario[i], mainquestion[i])
+    #print(tmp_prompt)
+    legalconept_prompts_exp3.append(tmp_prompt)
+    i +=1

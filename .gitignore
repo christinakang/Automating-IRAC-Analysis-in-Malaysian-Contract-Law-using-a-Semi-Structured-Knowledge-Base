@@ -1,0 +1,87 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.staging
+
+# API keys / credentials files
+secrets.json
+credentials.json
+config.secret.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-log.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Neo4j local data
+neo4j/data/
+neo4j/logs/
+neo4j/plugins/
+
+# Large derived/generated files (regenerate from code)
+df_data_prompt_result.csv
+neo4jCreation/legal_concepts_with_relations.json
+neo4jCreation/concept_statistics.json
+neo4jCreation/extracted_target_concepts.json
+neo4jCreation/target_concepts.json
+neo4jCreation/scenario_analysis.json
+
+# Generated prompt/response/evaluation CSVs (regenerate by running prompt scripts)
+promptsGeneration/*_prompts.csv
+promptsGeneration/*_response.csv
+promptsGeneration/*_eval.csv
+promptsGeneration/*_evaluation.csv
+
+# Retrieval and evaluation result CSVs (regenerate by running experiments)
+result/
+
+# Temp files
+~$*.xlsx
+*.lock
+
+# IDE
+.idea/
